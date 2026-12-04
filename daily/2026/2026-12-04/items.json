@@ -1,0 +1,223 @@
+[
+  {
+    "id": "682c8895324d",
+    "url": "https://www.douyin.com/video/7712056607932200859",
+    "source": "douyin",
+    "title": "用AI辅助科研：综述阅读、文献筛选与researchAtlas",
+    "author": "爱读书的Zoey",
+    "published": "2026-11-25 18:38",
+    "one_line": "科研老手思路结合AI：读综述、矩阵阅读法、researchAtlas快速摸清领域进展",
+    "summary": "视频介绍一套用AI辅助科研文献调研的方法：先阅读综述，了解领域分类、研究进展与空白；再用6个文献关系工具快速筛选文献；接着采用矩阵阅读法，让AI整理综述内容，判断问题是否已解决，从而定位研究进展与空白；最后用免费的researchAtlas工具快速了解研究进展、分类、分期和时间线。整体思路是借助AI把综述阅读与文献筛选流程化，帮助研究者快速掌握领域全貌并找到创新点。",
+    "key_points": [
+      "先读综述，明确领域分类、研究进展和空白",
+      "用6个文献关系工具快速筛选文献",
+      "矩阵阅读法让AI整理综述，判断问题是否已解决",
+      "researchAtlas免费，可快速查看研究进展、分类、分期和时间线"
+    ],
+    "body": "## 视频简介\n\n用科研老辈子的思路，用AI解决问题。 看到结尾的真爱粉有惊喜。#Zoey的系统学术训练课 #我在抖音学AI #科研人成长计划 #硕博圈 #我的工作有了AI搭子\n\n## 作者简介\n\n教大家AI辅助科研的技巧 。理想型：@爱学ai的Zoey\n AI时代下，读博不是终点 终身学习才是\n看亿点点心理哲学历史和物理（为什么叫爱读书）\n合作🌍：lovereadingzoey\n\n## 章节要点\n\n如何用科研老辈子的思路和AI解决问题，包括阅读综述、使用文献关系工具筛选文献、采用矩阵阅读法分析综述、使用researchAtlas工具快速了解研究进展。通过这些方法，可以快速了解领域内的研究进展、空白和创新点。\n\n- 00:00 **引言**\n- 00:18 **阅读综述**：阅读综述，了解领域分类、研究进展和空白，使用6个文献关系工具快速筛选文献。\n- 00:50 **矩阵阅读法**：使用矩阵阅读法，让AI整理综述，判断问题是否解决，确定研究进展和空白。\n- 01:36 **researchAtla...**：使用researchAtlas工具，快速了解研究进展、分类、分期和时间线，工具免费。",
+    "tags": [
+      "zoey的系统学术训练课",
+      "我在抖音学ai",
+      "科研人成长计划",
+      "硕博圈",
+      "我的工作有了ai搭子",
+      "AI辅助科研",
+      "文献综述",
+      "文献筛选",
+      "研究工具",
+      "科研方法"
+    ],
+    "relevance": 3,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [
+      {
+        "name": "researchAtlas",
+        "type": "tool",
+        "why": "免费的研究进展可视化工具，可快速查看领域分类、分期和时间线"
+      },
+      {
+        "name": "矩阵阅读法",
+        "type": "article",
+        "why": "配合AI整理综述、判断研究进展与空白的阅读方法"
+      }
+    ],
+    "meta": {
+      "description": "如何用科研老辈子的思路和AI解决问题，包括阅读综述、使用文献关系工具筛选文献、采用矩阵阅读法分析综述、使用researchAtlas工具快速了解研究进展。通过这些方法，可以快速了解领域内的研究进展、空白和创新点。",
+      "aweme_id": "7712056607932200859",
+      "duration_sec": 149,
+      "likes": 7992,
+      "comments": 219,
+      "shares": 1665,
+      "collects": 8585,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/03f955775fc23c70fb41d37c64f82e35~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111749200&x-signature=1NIzs88hl51sxVRmCjS5hms5Ul0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026120421470283272801CB7BB5315F71",
+      "signature": "教大家AI辅助科研的技巧 。理想型：@爱学ai的Zoey \n AI时代下，读博不是终点 终身学习才是\n看亿点点心理哲学历史和物理（为什么叫爱读书）\n合作🌍：lovereadingzoey"
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-04T21:47:16"
+  },
+  {
+    "id": "45adfbce698c",
+    "url": "https://www.douyin.com/video/7714699500123655451",
+    "source": "douyin",
+    "title": "用Gemini搭配SCI-Skills写论文的优劣与使用建议",
+    "author": "晚风(SCI-Skills)",
+    "published": "2026-12-02 21:34",
+    "one_line": "Gemini写论文逻辑清晰但易武断，建议先写工程书再交codex执行",
+    "summary": "该视频由SCI-Skills作者发布，讨论用Gemini辅助科研论文写作的实践经验。作者认为Gemini搭配SCI-Skills时，能给出清晰的逻辑链条、具体且有预期的创新点，生成代码质量较高，并能严格限制越界行为。但Gemini存在武断性，可能使论文证据链变得薄弱。因此作者建议的使用方式是：先让Gemini撰写工程书（研究方案），再由codex负责具体执行。视频整体为经验分享，未提供可复现的实验数据或工具链接。",
+    "key_points": [
+      "Gemini搭配SCI-Skills可产出清晰的逻辑链条和具体、有预期的创新点",
+      "Gemini生成的代码质量较高，且能严格限制越界",
+      "Gemini存在武断性，容易导致论文证据链薄弱",
+      "建议流程：Gemini写工程书，codex负责执行"
+    ],
+    "body": "## 视频简介\n\n最会写论文的“反重力” #研究生 #博士  #科研 #论文 #导师\n\n## 作者简介\n\nSCI-Skills作者，用AI赋能科研。\n领取资料进资料群，学习进步进会员群。\n论文辅导DT_wanfff(注明来意)\n\n## 章节要点\n\nGemini在写论文方面表现出色，搭配SCI-Skills能提供清晰的逻辑链条和具体的创新点。然而，其存在武断性，可能导致证据链薄弱。建议让Gemini写工程书，再由codex执行。\n\n- 00:02 **引言**\n- 00:34 **Gemini的优势**：Gemini搭配SCI-Skills，逻辑链条清晰，创新点具体且有预期，代码质量高，严格限制越界。\n- 01:18 **Gemini的不足**：Gemini存在武断性，可能导致论文证据链薄弱。\n- 01:32 **使用建议**：建议让Gemini写工程书，再由codex执行。",
+    "tags": [
+      "研究生",
+      "博士",
+      "科研",
+      "论文",
+      "导师",
+      "Gemini",
+      "AI辅助科研",
+      "论文写作",
+      "Codex",
+      "提示工程"
+    ],
+    "relevance": 3,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [
+      {
+        "name": "Gemini",
+        "type": "model",
+        "why": "视频核心讨论的论文写作辅助模型，作者评价其逻辑清晰但存在武断性"
+      },
+      {
+        "name": "SCI-Skills",
+        "type": "tool",
+        "why": "作者开发的科研提示词/技能集，与Gemini搭配用于论文写作"
+      },
+      {
+        "name": "codex",
+        "type": "tool",
+        "why": "作者建议用于执行Gemini所写工程书的代码执行工具"
+      }
+    ],
+    "meta": {
+      "description": "Gemini在写论文方面表现出色，搭配SCI-Skills能提供清晰的逻辑链条和具体的创新点。然而，其存在武断性，可能导致证据链薄弱。建议让Gemini写工程书，再由codex执行。",
+      "aweme_id": "7714699500123655451",
+      "duration_sec": 101,
+      "likes": 8620,
+      "comments": 195,
+      "shares": 2191,
+      "collects": 6036,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/7bccdda74a018b7b1e69a9d78bfa0ef9~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111749200&x-signature=kq5cEFBxHdEkkDiSAFhkSfUUfFU%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612042147034D57F42A7B5135B79E8C",
+      "signature": "SCI-Skills作者，用AI赋能科研。\n领取资料进资料群，学习进步进会员群。\n论文辅导DT_wanfff(注明来意)"
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-04T21:47:16"
+  },
+  {
+    "id": "1be424958f49",
+    "url": "https://www.douyin.com/video/7714189098193328250",
+    "source": "douyin",
+    "title": "如何有张力的撰写学术论文的摘要？让人觉得你这个主题必须要做，且急需做，有看下去的兴趣#研究生论文 #论文干货 #文字张力#阅读兴趣#论文摘要",
+    "author": "丁小兵",
+    "published": "2026-12-01 12:33",
+    "one_line": "如何撰写有张力的学术论文摘要，包括研究背景和问题的重要性、现有研究的不足、核心方法、具体研究内容、量化结果、研究发现、理论贡献与实践价值。强调摘要应具有清晰的逻辑主线，让读者相信研究问题的重要性、方法的正确性、结果的有效性和结论的价值。",
+    "summary": "江苏上海高考志愿，大学学习生活，考研与读研，读博，学术论文撰写与投稿，就业交流 如何撰写有张力的学术论文摘要，包括研究背景和问题的重要性、现有研究的不足、核心方法、具体研究内容、量化结果、研究发现、理论贡献与实践价值。强调摘要应具有清晰的逻辑主线，让读者相信研究问题的重要性、方法的正确性、结果的有效性和结论的价值。",
+    "key_points": [
+      "00:00 引言",
+      "00:40 摘要的作用：摘要需让读者在短时间内了解论文的研究目的、现有研究不足、方法效果和研究价值。",
+      "01:20 高水平摘要的观点：高水平摘要需完成一次完整的学术说服，建议按照7个层次撰写。",
+      "01:44 研究背景和问题的重要性：直接切入迫切需要解决的科学或工程问题，传递研究场景变化、新问题和解决问题的紧迫性。",
+      "03:03 现有研究的不足：指出已有研究不能解决关键问题，引出要做的研究。",
+      "04:03 核心方法：突出核心方法理论框架或构建的模型。",
+      "04:50 具体研究内容：详细阐述研究工作的核心步骤，包括数据处理、模型构建、算法应用和解决的问题。",
+      "06:14 量化结果：用数据说话，明确比较对象、评价指标和实验条件。"
+    ],
+    "body": "## 视频简介\n\n如何有张力的撰写学术论文的摘要？让人觉得你这个主题必须要做，且急需做，有看下去的兴趣#研究生论文 #论文干货 #文字张力#阅读兴趣#论文摘要\n\n## 作者简介\n\n江苏上海高考志愿，大学学习生活，考研与读研，读博，学术论文撰写与投稿，就业交流\n\n## 章节要点\n\n如何撰写有张力的学术论文摘要，包括研究背景和问题的重要性、现有研究的不足、核心方法、具体研究内容、量化结果、研究发现、理论贡献与实践价值。强调摘要应具有清晰的逻辑主线，让读者相信研究问题的重要性、方法的正确性、结果的有效性和结论的价值。\n\n- 00:00 **引言**\n- 00:40 **摘要的作用**：摘要需让读者在短时间内了解论文的研究目的、现有研究不足、方法效果和研究价值。\n- 01:20 **高水平摘要的观点**：高水平摘要需完成一次完整的学术说服，建议按照7个层次撰写。\n- 01:44 **研究背景和问题的重要性**：直接切入迫切需要解决的科学或工程问题，传递研究场景变化、新问题和解决问题的紧迫性。\n- 03:03 **现有研究的不足**：指出已有研究不能解决关键问题，引出要做的研究。\n- 04:03 **核心方法**：突出核心方法理论框架或构建的模型。\n- 04:50 **具体研究内容**：详细阐述研究工作的核心步骤，包括数据处理、模型构建、算法应用和解决的问题。\n- 06:14 **量化结果**：用数据说话，明确比较对象、评价指标和实验条件。\n- 07:27 **研究发现**：提炼研究发现，揭示新规律或认识。\n- 08:17 **理论贡献与实践价值**：明确研究成果的应用领域。\n- 09:09 **总结**\n- 09:53 **提醒**：摘要需有清晰的逻辑主线，串联各部分内容。\n- 10:40 **结语**",
+    "tags": [
+      "学术写作",
+      "论文摘要",
+      "研究生论文",
+      "论文干货",
+      "文字张力",
+      "阅读兴趣"
+    ],
+    "relevance": 1,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "description": "如何撰写有张力的学术论文摘要，包括研究背景和问题的重要性、现有研究的不足、核心方法、具体研究内容、量化结果、研究发现、理论贡献与实践价值。强调摘要应具有清晰的逻辑主线，让读者相信研究问题的重要性、方法的正确性、结果的有效性和结论的价值。",
+      "aweme_id": "7714189098193328250",
+      "duration_sec": 702,
+      "likes": 2868,
+      "comments": 42,
+      "shares": 487,
+      "collects": 2697,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d411b2fed637c1bf41a842a4e23bab33~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111720400&x-signature=2n0v5N%2BFZsE0eNFS6MY9eFEYQf4%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612041334489960EFEE39C7B709DFD5",
+      "signature": "江苏上海高考志愿，大学学习生活，考研与读研，读博，学术论文撰写与投稿，就业交流"
+    },
+    "note": "如何有张力地撰写学术论文摘要",
+    "status": "ok",
+    "error": "",
+    "analyzer": "rules",
+    "processed_at": "2026-12-04T13:34:57"
+  },
+  {
+    "id": "986222433382",
+    "url": "https://www.douyin.com/video/7688296749173498299",
+    "source": "douyin",
+    "title": "科研入门从 0 开始的保姆级指南来了，掌握科研写论文的基本流程#论文 #研究生 #博士 #科研 #干货分享",
+    "author": "张博士加油呀",
+    "published": "2026-09-22 17:58",
+    "one_line": "张博 北理工机器人方向博士，硕导，分享科研、AI、本硕博教育方面心得；",
+    "summary": "张博 北理工机器人方向博士，硕导，分享科研、AI、本硕博教育方面心得；",
+    "key_points": [
+      "科研入门从 0 开始的保姆级指南来了，掌握科研写论文的基本流程#论文 #研究生 #博士 #科研 #干货分享",
+      "张博 北理工机器人方向博士，硕导，分享科研、AI、本硕博教育方面心得；"
+    ],
+    "body": "## 视频简介\n\n科研入门从 0 开始的保姆级指南来了，掌握科研写论文的基本流程#论文 #研究生 #博士 #科研 #干货分享\n\n## 作者简介\n\n赵博吉大兽医博士,硕导；\n张博 北理工机器人方向博士，硕导，分享科研、AI、本硕博教育方面心得；\n合：zpfzpf82",
+    "tags": [
+      "科研入门",
+      "论文写作",
+      "论文",
+      "研究生",
+      "博士",
+      "科研",
+      "干货分享"
+    ],
+    "relevance": 1,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "aweme_id": "7688296749173498299",
+      "duration_sec": 45,
+      "likes": 8843,
+      "comments": 181,
+      "shares": 2560,
+      "collects": 9710,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d8bc73c74f6a74f9e9f5c1e4eefee774~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111720400&x-signature=v9zzdgAIenltv%2B4awJArRP25cG0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261204133450FF07EE6D42DDE30F968F",
+      "signature": "赵博吉大兽医博士,硕导；\n张博 北理工机器人方向博士，硕导，分享科研、AI、本硕博教育方面心得；\n合：zpfzpf82"
+    },
+    "note": "科研入门从0开始的保姆级指南",
+    "status": "ok",
+    "error": "",
+    "analyzer": "rules",
+    "processed_at": "2026-12-04T13:34:57"
+  }
+]
