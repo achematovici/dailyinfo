@@ -1,12 +1,13 @@
 # 每日信息整理 · 2026-12-05
 
-> 共 17 条链接：重点 11 条，低相关 2 条，失败/无效 4 条。生成于 2026-12-06 08:20。
+> 共 17 条链接：重点 11 条，低相关 3 条，失败/无效 3 条。生成于 2026-12-06 08:21。
 
 ## 重点资源
 
 ### 代码仓库
 
 - **[yrui-cmd/cell_su7](https://github.com/yrui-cmd/cell_su7)** — 文中核心 skill 的开源仓库，可直接获取并使用该位图转 PPT 工具。（出自 [cell_su7 skill：配合豆包或 Codex 实现位](items/douyin-9cdffa6cee72.md)、[用 Codex 配合 cell_su7 skill 将位图转](items/douyin-6fe6e176d131.md)）
+- **[onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent)** — 视频介绍的开源项目：ESP32-S3 用 USB 模拟键鼠，配合辅助触控操控 iPhone。（出自 [ESP32-iphone-agent：用十几元的开发板操控 ](items/douyin-06d26a35ff51.md)）
 - **[HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills)** — 文章核心介绍的开源项目仓库，包含科研写作指南与 12 个可安装的科研 Skill，可直接查看安装与使用方式。（出自 [港科大开源项目 Supervisor-Skills：把博导经](items/douyin-37d2159a32ca.md)）
 
 ## 内容速览
@@ -124,6 +125,7 @@ Anthropic科学家、扩散模型早期研究者Jascha Sohl-Dickstein在斯坦�
 ## 低相关内容
 
 - [如何辨别“大厂幼年体”与“伪幼年体”公司](items/douyin-22d55f4fe479.md) · `douyin` — 用三张榜单交叉验证，识别真正在成长中的初创公司
+- [比赛PPT排版技巧视频简介（与AI主题无关）](items/douyin-df1640ee607f.md) · `douyin` — 比赛 PPT：标题框、文案拆分、地图、书法总结句和装饰线的做法。
 - [读文献的七个步骤：科研论文阅读方法](items/douyin-9e515b2015d3.md) · `douyin` — 科研读论文七步法：从摘要图表到批判性复现与质疑
 
 ## 未成功处理
@@ -132,5 +134,4 @@ Anthropic科学家、扩散模型早期研究者Jascha Sohl-Dickstein在斯坦�
 | --- | --- | --- |
 | [PPT设计Skill短视频（无实质内容）](https://www.douyin.com/video/7693612607256976817) | douyin | 正文仅有视频简介与作者引流信息，无任何实质技术内容或可提取信息 |
 | [ai_scientific_agent Agent时代，我们都是碳基NPC  #ai_scienti](https://www.douyin.com/video/7707716964365438248) | douyin | 正文仅为抖音视频简介与作者简介，无任何实质内容，无法提取有效信息 |
-| [比赛PPT排版技巧视频简介（与AI主题无关）](https://www.douyin.com/video/7696734306903000403) | douyin | 内容为PPT排版教学视频简介，与读者关注的大模型/LLM、AI Agent、开源工具主题无关，且正文信息量极少，主要为作者引流广告。 |
 | [科研绘图视频（无实质内容）](https://www.douyin.com/video/7708717661517139242) | douyin | 正文仅为视频简介和引流话术，无实质技术内容，且无可用候选资源 |

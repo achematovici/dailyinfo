@@ -94,7 +94,17 @@
     "relevance": 4,
     "is_valid": true,
     "invalid_reason": "",
-    "resources": [],
+    "resources": [
+      {
+        "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+        "type": "repo",
+        "name": "onehumanbeing/esp32-iphone-agent",
+        "why": "视频介绍的开源项目：ESP32-S3 用 USB 模拟键鼠，配合辅助触控操控 iPhone。",
+        "importance": 3,
+        "context": "esp32-iphone-agent",
+        "id": "R1"
+      }
+    ],
     "mentioned": [
       {
         "name": "esp32-iphone-agent",
@@ -744,6 +754,57 @@
     "processed_at": "2026-12-06T08:19:57"
   },
   {
+    "id": "df1640ee607f",
+    "url": "https://www.douyin.com/video/7696734306903000403",
+    "source": "douyin",
+    "title": "比赛PPT排版技巧视频简介（与AI主题无关）",
+    "author": "竹生PPT（接美化）",
+    "published": "2026-10-15 11:40",
+    "one_line": "比赛 PPT：标题框、文案拆分、地图、书法总结句和装饰线的做法。",
+    "summary": "该内容为抖音短视频简介，主题是比赛类PPT的排版美化技巧，包括标题框绘制、文案拆分、地图制作、总结性文字处理和装饰线条等步骤，作者为PPT设计师并附有付费美化定制联系方式。全文未涉及大模型、AI Agent或开源工具相关内容，属于设计排版教学与商业引流，与读者关注主题不相关。",
+    "key_points": [
+      "内容主题为比赛PPT排版美化，非AI技术内容",
+      "涉及标题框、文案拆分、地图制作、总结文字、装饰线条等排版步骤",
+      "作者为PPT设计师，提供付费美化定制服务",
+      "全文无大模型、AI Agent或开源工具相关信息"
+    ],
+    "body": "## 视频简介\n\n第8集 比赛PPT制作 原文稿已脱敏，文案数据对不上是正常的，仅供参考学习排版\n#PPT代做 #挑战杯PPT #创新创业大赛 #大学生PPT #PPT排版\n\n## 作者简介\n\n🍊三年经验PPT设计师\n需美化定制➕🛰ppt565-656（15/页起）\n🍊排版，美化，定制\n🍊创新大赛/挑战杯/职业规划/演讲宣讲…\n\n## 章节要点\n\n如何制作比赛PPT，包括标题框、文案拆分、地图制作、总结性文字和装饰线条等步骤，通过这些技巧可以使PPT更具吸引力和专业性。\n\n- 00:00 **标题框**：绘制渐变圆角矩形作为文字衬底，标题框由圆角矩形和三角形组合而成。\n- 00:19 **文案拆分**：将原文案拆分成小段文字和关键词，重点展现数据，可在关键词前加图标。\n- 00:51 **地图制作**：制作地图，设置文字白色描边加阴影，调整地图轮廓透视，填充区域颜色，添加定位图标。\n- 01:42 **总结性文字**：使用书法字体，复制设置白色描边加阴影，使文字醒目。\n- 01:48 **装饰线条**：插入长条矩形调整控点弯曲，复制填充白色置于底层，设置阴影。",
+    "tags": [
+      "抖音",
+      "PPT",
+      "ppt代做",
+      "挑战杯ppt",
+      "创新创业大赛",
+      "大学生ppt",
+      "ppt排版",
+      "PPT排版",
+      "设计教学",
+      "短视频",
+      "无关内容"
+    ],
+    "relevance": 1,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "description": "如何制作比赛PPT，包括标题框、文案拆分、地图制作、总结性文字和装饰线条等步骤，通过这些技巧可以使PPT更具吸引力和专业性。",
+      "aweme_id": "7696734306903000403",
+      "duration_sec": 120,
+      "likes": 41376,
+      "comments": 399,
+      "shares": 5517,
+      "collects": 15594,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/cd824ce412e14c8327bdcc3f15866bcb~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111875200&x-signature=SsHK1AxhmSSChrtDFQYluraGZSc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612060819232F6E2513354D166A4C4C",
+      "signature": "🍊三年经验PPT设计师\n需美化定制➕🛰ppt565-656（15/页起）\n🍊排版，美化，定制\n🍊创新大赛/挑战杯/职业规划/演讲宣讲…"
+    },
+    "note": "竹生PPT：第 8 集比赛 PPT",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-06T08:19:57"
+  },
+  {
     "id": "9e515b2015d3",
     "url": "https://www.douyin.com/video/7693501340970646459",
     "source": "douyin",
@@ -873,57 +934,6 @@
       "signature": "环境专业博士生男，中二精苏喜欢装杯"
     },
     "note": "普通且自信的小肥羊：ai scientific agent",
-    "status": "ok",
-    "error": "",
-    "analyzer": "llm",
-    "processed_at": "2026-12-06T08:19:57"
-  },
-  {
-    "id": "df1640ee607f",
-    "url": "https://www.douyin.com/video/7696734306903000403",
-    "source": "douyin",
-    "title": "比赛PPT排版技巧视频简介（与AI主题无关）",
-    "author": "竹生PPT（接美化）",
-    "published": "2026-10-15 11:40",
-    "one_line": "PPT排版教学视频，与LLM、Agent、开源工具无关。",
-    "summary": "该内容为抖音短视频简介，主题是比赛类PPT的排版美化技巧，包括标题框绘制、文案拆分、地图制作、总结性文字处理和装饰线条等步骤，作者为PPT设计师并附有付费美化定制联系方式。全文未涉及大模型、AI Agent或开源工具相关内容，属于设计排版教学与商业引流，与读者关注主题不相关。",
-    "key_points": [
-      "内容主题为比赛PPT排版美化，非AI技术内容",
-      "涉及标题框、文案拆分、地图制作、总结文字、装饰线条等排版步骤",
-      "作者为PPT设计师，提供付费美化定制服务",
-      "全文无大模型、AI Agent或开源工具相关信息"
-    ],
-    "body": "## 视频简介\n\n第8集 比赛PPT制作 原文稿已脱敏，文案数据对不上是正常的，仅供参考学习排版\n#PPT代做 #挑战杯PPT #创新创业大赛 #大学生PPT #PPT排版\n\n## 作者简介\n\n🍊三年经验PPT设计师\n需美化定制➕🛰ppt565-656（15/页起）\n🍊排版，美化，定制\n🍊创新大赛/挑战杯/职业规划/演讲宣讲…\n\n## 章节要点\n\n如何制作比赛PPT，包括标题框、文案拆分、地图制作、总结性文字和装饰线条等步骤，通过这些技巧可以使PPT更具吸引力和专业性。\n\n- 00:00 **标题框**：绘制渐变圆角矩形作为文字衬底，标题框由圆角矩形和三角形组合而成。\n- 00:19 **文案拆分**：将原文案拆分成小段文字和关键词，重点展现数据，可在关键词前加图标。\n- 00:51 **地图制作**：制作地图，设置文字白色描边加阴影，调整地图轮廓透视，填充区域颜色，添加定位图标。\n- 01:42 **总结性文字**：使用书法字体，复制设置白色描边加阴影，使文字醒目。\n- 01:48 **装饰线条**：插入长条矩形调整控点弯曲，复制填充白色置于底层，设置阴影。",
-    "tags": [
-      "抖音",
-      "PPT",
-      "ppt代做",
-      "挑战杯ppt",
-      "创新创业大赛",
-      "大学生ppt",
-      "ppt排版",
-      "PPT排版",
-      "设计教学",
-      "短视频",
-      "无关内容"
-    ],
-    "relevance": 1,
-    "is_valid": false,
-    "invalid_reason": "内容为PPT排版教学视频简介，与读者关注的大模型/LLM、AI Agent、开源工具主题无关，且正文信息量极少，主要为作者引流广告。",
-    "resources": [],
-    "mentioned": [],
-    "meta": {
-      "description": "如何制作比赛PPT，包括标题框、文案拆分、地图制作、总结性文字和装饰线条等步骤，通过这些技巧可以使PPT更具吸引力和专业性。",
-      "aweme_id": "7696734306903000403",
-      "duration_sec": 120,
-      "likes": 41376,
-      "comments": 399,
-      "shares": 5517,
-      "collects": 15594,
-      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/cd824ce412e14c8327bdcc3f15866bcb~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111875200&x-signature=SsHK1AxhmSSChrtDFQYluraGZSc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612060819232F6E2513354D166A4C4C",
-      "signature": "🍊三年经验PPT设计师\n需美化定制➕🛰ppt565-656（15/页起）\n🍊排版，美化，定制\n🍊创新大赛/挑战杯/职业规划/演讲宣讲…"
-    },
-    "note": "竹生PPT：第 8 集比赛 PPT",
     "status": "ok",
     "error": "",
     "analyzer": "llm",
