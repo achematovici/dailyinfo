@@ -1,5 +1,5 @@
 ---
-title: 港科大开源项目 Supervisor-Skills：把博导经验封装成 12 个科研 Skill
+title: 港科大开源项目 Supervisor-Skills：把博导经验封装成 12 个科研 AI Skill
 url: https://www.douyin.com/video/7705936931104178152
 source: douyin
 author: 博士科研君
@@ -8,40 +8,36 @@ relevance: 4
 tags:
 - 抖音
 - 科研
-- 论文写作
-- 读博日常
-- 研究生日常
-- 学术润色
-- AI科研
-- 开源项目
 - AI Agent
-- 科研工具
-- Skill
+- 开源项目
+- 科研写作
+- LLM 应用
+- Skill 工程
 valid: true
 analyzer: llm
-processed_at: '2026-12-05T23:45:18'
+processed_at: '2026-12-06T08:19:57'
 ---
 
-# 港科大开源项目 Supervisor-Skills：把博导经验封装成 12 个科研 Skill
+# 港科大开源项目 Supervisor-Skills：把博导经验封装成 12 个科研 AI Skill
 
-> 港科大团队开源 Supervisor-Skills，将博导科研经验拆成 12 个可安装的 AI Skill。
+> 港科大团队开源 Supervisor-Skills，将科研流程拆成 12 个可安装的 AI Skill。
 
 来源：[douyin](https://www.douyin.com/video/7705936931104178152) · 作者：博士科研君 · 发布：2026-11-09 06:50 · 相关度：★★★★☆
 
-标签：`抖音` `科研` `论文写作` `读博日常` `研究生日常` `学术润色` `AI科研` `开源项目` `AI Agent` `科研工具` `Skill`
+标签：`抖音` `科研` `AI Agent` `开源项目` `科研写作` `LLM 应用` `Skill 工程`
 
 备注：博士科研君：把十年博导经验装进 AI 指导写论文
 
 ## 摘要
 
-视频介绍香港科技大学（广州）骆老师团队在 GitHub 上开源的项目 Supervisor-Skills，该项目已获 1 万+ star。项目把十年博导带学生的隐性科研经验整理为系统化的《科研与写作指南》，并拆分为 12 个可独立安装的科研 Skill，覆盖 Idea 评估、文献调研、论文撰写、去 AI 味润色、科研作图、投稿前审查、审稿意见回复等科研全流程。视频本身仅做概述，未给出安装指令与仓库地址，作者引导观众在评论区留言获取，并预告后续视频将逐个讲解各 Skill 的用途与用法。
+视频介绍了香港科技大学（广州）骆老师团队在 GitHub 上发布的开源项目 Supervisor-Skills，该项目在 GitHub 上已获得 1 万+ 星标。项目把十年博导带学生的隐性科研经验整理成系统化的《科研与写作指南》，并拆分为 12 个可单独安装的科研 Skill，覆盖 Idea 评估、文献调研、论文撰写、去 AI 味润色、科研作图、投稿前审查和审稿意见回复等科研全流程环节。作者称用户可通过搜索项目名称安装 skill 仓库，后续视频将逐一介绍各 Skill 的用途与具体用法。视频本身未展示安装指令与仓库地址，需在评论区获取。
 
 ## 要点
 
 - 项目由香港科技大学（广州）骆老师团队开源，GitHub 星标超过 1 万。
-- 内容分为系统化《科研与写作指南》与 12 个可拆开安装的科研 Skill 两部分。
+- 内容分为系统化《科研与写作指南》和 12 个可拆开安装的科研 Skill 两部分。
 - Skill 覆盖 Idea 评估、文献调研、论文撰写、去 AI 味润色、科研作图、投稿前审查、审稿意见回复等环节。
-- 视频未提供安装指令和仓库链接，需在评论区留言获取，后续视频将逐个讲解 Skill 用法。
+- 安装方式为搜索项目名称后安装 skill 仓库，具体指令未在视频正文给出。
 
 ## 提取正文
 
@@ -70,7 +66,7 @@ processed_at: '2026-12-05T23:45:18'
 
 | 重要度 | 类型 | 资源 | 说明 |
 | --- | --- | --- | --- |
-| ★★★ | 代码仓库 | **[Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills)** | 文章核心介绍的开源项目仓库，包含科研写作指南与 12 个可安装的科研 Skill。 |
+| ★★★ | 代码仓库 | **[HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills)** | 文章核心介绍的开源项目仓库，包含科研写作指南与 12 个可安装的科研 Skill，可直接查看安装与使用方式。 |
 
 ## 元信息
 
