@@ -1,0 +1,171 @@
+[
+  {
+    "id": "3948d3260ef4",
+    "url": "https://www.douyin.com/video/7715836784680160521",
+    "source": "douyin",
+    "title": "Gemini 与 Codex 双 AI 协作科研工作流",
+    "author": "晚风(SCI-Skills)",
+    "published": "2026-12-05 23:07",
+    "one_line": "Gemini 出方案、Codex 拆风险，双 AI 协作提升论文写作效率",
+    "summary": "该短视频介绍一种双 AI 协作的科研写作方法：由 Gemini 负责提出研究思路与方案，Codex 负责给出简洁回执并拆解算法与实验风险，二者优势互补。作者称借助其 SCI-Skills 流程，可避免论文中出现生造概念和防御性补实验，从而提前规避风险、提高论文写作效率。视频包含引言、结合优势、操作演示与优势总结四个章节，整体为方法论演示，未提供具体代码或可复现细节。",
+    "key_points": [
+      "Gemini 侧重提出研究角度与方案，Codex 侧重算法实现与风险拆解",
+      "双 AI 分工可减少论文中的生造概念与防御性补实验",
+      "Codex 以简洁回执形式反馈，避免冗长且防御性的结论",
+      "作者提出 SCI-Skills 流程作为该协作方式的载体",
+      "内容为短视频方法论演示，无具体代码或可复现细节"
+    ],
+    "body": "## 视频简介\n\ngemini codex 双AI科研 #研究生 #博士 #论文 #科研 #导师\n\n## 作者简介\n\nSCI-Skills作者，用AI赋能科研。\n领取资料进资料群，学习进步进会员群。\n论文辅导DT_wanfff(注明来意，研三救不了)\n\n## 章节要点\n\nGemini和Codex结合使用可提高论文写作效率，避免概念错误和防御性实验。通过SCI-Skills，Gemini提供方案，Codex给出简洁回执，双方优势互补，提前规避风险。\n\n- 00:03 **引言**\n- 00:21 **结合优势**：结合Gemini的想法优势和Codex的算法优势，避免论文被造概念或防御性补实验。\n- 00:43 **操作演示**：在SCI-Skills加持下，Gemini给方案，Codex给回执，简洁且避免防御性结论。\n- 01:14 **优势总结**：Gemini找角度，Codex拆风险，提前规避风险。",
+    "tags": [
+      "抖音",
+      "AI 科研",
+      "Gemini",
+      "Codex",
+      "论文写作",
+      "工作流"
+    ],
+    "relevance": 3,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [
+      {
+        "name": "Gemini",
+        "type": "model",
+        "why": "Google 的多模态大模型，文中用于提出研究方案与思路"
+      },
+      {
+        "name": "Codex",
+        "type": "model",
+        "why": "OpenAI 的代码模型，文中用于给出简洁回执并拆解算法风险"
+      },
+      {
+        "name": "SCI-Skills",
+        "type": "tool",
+        "why": "作者提出的科研 AI 协作流程或资料体系，用于承载双 AI 分工"
+      }
+    ],
+    "meta": {
+      "description": "Gemini和Codex结合使用可提高论文写作效率，避免概念错误和防御性实验。通过SCI-Skills，Gemini提供方案，Codex给出简洁回执，双方优势互补，提前规避风险。",
+      "aweme_id": "7715836784680160521",
+      "duration_sec": 93,
+      "likes": 32281,
+      "comments": 625,
+      "shares": 8941,
+      "collects": 29750,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/6c7ec02bffc87d4c9c87e6860c0a5436~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112861600&x-signature=D38W6SWsh8qfopW8bkpFp%2FnFHlg%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261217181850B77F27E7C0FA3C818668",
+      "signature": "SCI-Skills作者，用AI赋能科研。\n领取资料进资料群，学习进步进会员群。\n论文辅导DT_wanfff(注明来意，研三救不了)"
+    },
+    "note": "晚风(SCI-Skills)：gemini codex 双AI科研 #研究生",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-17T18:21:33"
+  },
+  {
+    "id": "997318f8e372",
+    "url": "https://www.douyin.com/video/7719098532392733967",
+    "source": "douyin",
+    "title": "用Gemini与Codex联合写论文的实践分享",
+    "author": "Bug1米8（攻博版）",
+    "published": "2026-12-14 21:05",
+    "one_line": "Gemini框架清晰但图表弱，Codex写作偏防御，二者结合可提升论文质量",
+    "summary": "一位计算机博士在视频中分享用Gemini与Codex联合进行科研论文写作的经验。作者指出，GPT在论文写作中防御性写作问题较重，容易否定投稿；Gemini认可度高但过于乐观，会鼓励投稿。作者计划让Gemini为Codex调整指令，通过两者博弈推进研究。Gemini生成的英文稿符合IEEE风格，框架清晰、贡献明确，但图表风格不佳；中文版稿子的图表则较为标准。作者建议有条件的同学尝试用Codex和Gemini联合写论文，结合二者优势，并称预计10天内完成一篇一区top论文。",
+    "key_points": [
+      "GPT写论文防御性写作问题重，倾向否定投稿；Gemini过于乐观，倾向鼓励投稿",
+      "Gemini生成的英文稿符合IEEE风格，框架清晰、贡献明确，但图表风格不佳",
+      "中文版稿子的图表较为标准，可与英文稿互补",
+      "建议让Gemini为Codex调整指令，通过两者博弈优化论文",
+      "作者称预计10天内完成一篇一区top论文"
+    ],
+    "body": "## 视频简介\n\n10天完成一篇一区top，如何用Gemini+Codex科研 #科研 #Gemini #codex #SCI #AI科研\n\n## 作者简介\n\n💻 计算机博士\n论文写作|期刊发表|课题申报\n论文|期刊|课题申报|申博问题🉑私\n📮：798142627@qq.com\n\n## 章节要点\n\n如何利用Gemini和Codex进行科研写作。Gemini生成的论文框架清晰，但图表风格不佳；Codex生成的论文更具防御性。建议结合两者优势，优化论文质量。\n\n- 00:00 **引言**\n- 00:13 **Gemini与Codex...**：GPT写论文防御性写作问题重，Gemini认可度高但过于乐观。\n- 00:40 **研究过程与结果预测**：研究过程中，GPT否定投稿，Gemini鼓励投稿，作者计划让Gemini给Codex调指令，两者博弈，预计10天内完成一区top论文。\n- 02:30 **Gemini生成的英文稿...**：Gemini生成的英文稿子符合IEEE风格，框架清晰，贡献明确，但图表风格不佳。\n- 04:05 **中文版稿子**：中文版稿子图表标准。\n- 04:12 **建议**：建议有条件的同学尝试用Codex和Gemini联合写论文，结合二者优势。",
+    "tags": [
+      "抖音",
+      "Gemini",
+      "Codex",
+      "AI科研写作",
+      "论文写作",
+      "LLM应用"
+    ],
+    "relevance": 3,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [
+      {
+        "name": "Gemini",
+        "type": "model",
+        "why": "Google的大模型，文中用于生成论文框架与英文稿，框架清晰但图表风格不佳"
+      },
+      {
+        "name": "Codex",
+        "type": "model",
+        "why": "文中用于论文写作，写作风格更具防御性，可与Gemini互补"
+      },
+      {
+        "name": "GPT",
+        "type": "model",
+        "why": "文中作为对比，指出其论文写作防御性问题较重"
+      }
+    ],
+    "meta": {
+      "description": "如何利用Gemini和Codex进行科研写作。Gemini生成的论文框架清晰，但图表风格不佳；Codex生成的论文更具防御性。建议结合两者优势，优化论文质量。",
+      "aweme_id": "7719098532392733967",
+      "duration_sec": 272,
+      "likes": 10875,
+      "comments": 379,
+      "shares": 2661,
+      "collects": 8991,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/394f2e230c58c69dd27ed4ccab589145~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112861600&x-signature=2suZBErG%2FgDhbujQYJPrWDv7g48%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612171818266DC354ACAC376D90FFEC",
+      "signature": "💻 计算机博士\n论文写作|期刊发表|课题申报\n论文|期刊|课题申报|申博问题🉑私\n📮：798142627@qq.com"
+    },
+    "note": "Bug1米8（攻博版）：10天完成一篇一区top，如何用Gemini+Co...",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-17T18:21:33"
+  },
+  {
+    "id": "5dfbad98ad39",
+    "url": "https://www.douyin.com/video/7719052941365545471",
+    "source": "douyin",
+    "title": "一键查询推免高校专业及录取人数（抖音短视频）",
+    "author": "要上岸Surging",
+    "published": "2026-12-14 15:07",
+    "one_line": "抖音保研辅导引流短视频，无实质信息",
+    "summary": "该页面为抖音短视频的简介与作者简介，内容仅包含“一键查询推免高校专业及录取人数”的营销标题、保研相关话题标签，以及作者的保研辅导引流信息（联系方式、公众号等）。正文缺失，未说明所用工具、数据来源或实现方式，与读者关注的大模型、AI Agent、开源工具主题无关。",
+    "key_points": [
+      "页面仅为短视频简介，无正文内容",
+      "内容为保研辅导营销引流，非技术分享",
+      "未提及任何工具、模型、数据集或开源项目"
+    ],
+    "body": "## 视频简介\n\n全网首发！一键查询推免高校专业及录取人数 #保研 #大学生 #研究生 #推免 #要上岸Surging\n\n## 作者简介\n\n🏆985保研面试第一｜SCI一区Top ｜校长奖章🎖️\n🚩保研辅导➕卫⭐️19165647848（备注来意）📕同名\n🏅全学科辅导，清北复交浙等985、211硕博团队⚠️非机构\n🚢宫仲号【保研要上岸】👉最新保研信息差",
+    "tags": [
+      "抖音",
+      "保研",
+      "短视频",
+      "营销引流",
+      "无关内容"
+    ],
+    "relevance": 1,
+    "is_valid": false,
+    "invalid_reason": "内容为抖音短视频简介与作者营销引流信息，正文缺失，未提供任何可提取的技术或资源信息",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "aweme_id": "7719052941365545471",
+      "duration_sec": 49,
+      "likes": 5630,
+      "comments": 884,
+      "shares": 1463,
+      "collects": 4342,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/197a9f4bb8411d889dc3fd60b49d80cb~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112861600&x-signature=hSGwSDqxMGJIuwMEGKyX3AvItyQ%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261217181838589979BB0DA6F39F3CCD",
+      "signature": "🏆985保研面试第一｜SCI一区Top ｜校长奖章🎖️\n🚩保研辅导➕卫⭐️19165647848（备注来意）📕同名\n🏅全学科辅导，清北复交浙等985、211硕博团队⚠️非机构\n🚢宫仲号【保研要上岸】👉最新保研信息差"
+    },
+    "note": "要上岸Surging：全网首发！一键查询推免高校专业及录取人数 #保研",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-17T18:21:33"
+  }
+]
