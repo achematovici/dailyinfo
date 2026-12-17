@@ -1,0 +1,50 @@
+[
+  {
+    "id": "f0bbf95a7d73",
+    "url": "https://www.douyin.com/video/7713178504913167743",
+    "source": "douyin",
+    "title": "抖音短视频：校园跑地图操作教程（无实质内容）",
+    "author": "一白",
+    "published": "2026-11-28 19:11",
+    "one_line": "仅含话题标签与引流文案，无可提取信息。",
+    "summary": "该页面为抖音短视频的简介页，正文只有话题标签（#校园跑 #地图操作教程 #github #豆包工作）和作者简介“所有软件均可通过视频内的提示词获取，提示词一般在视频后10s”。页面未包含任何关于工具、项目、模型或方法的具体描述，也没有可访问的资源链接，无法判断其涉及的具体技术内容。",
+    "key_points": [
+      "正文仅为话题标签与作者引流说明，无技术信息",
+      "提及 GitHub、豆包工作等关键词，但未给出具体项目或链接",
+      "提示词需通过视频画面截图获取，页面本身不可得"
+    ],
+    "body": "## 视频简介\n\n有了这个谁还校园跑啊 #校园跑 #地图操作教程 #github #豆包工作 #自从我开始用豆包工作 #vibe知识大赏\n\n## 作者简介\n\n你的专属宝藏博主\n所有软件均可通过视频内的提示词获取\n提示词一般在视频后10s\n截图识别即可",
+    "tags": [
+      "抖音",
+      "校园跑",
+      "地图操作教程",
+      "github",
+      "豆包工作",
+      "自从我开始用豆包工作",
+      "vibe知识大赏",
+      "无效内容",
+      "地图操作",
+      "豆包"
+    ],
+    "relevance": 1,
+    "is_valid": false,
+    "invalid_reason": "正文仅为抖音视频简介与作者简介，无任何实质内容，未提供工具名称、项目链接或技术细节，属于引流型短视频文案。",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "aweme_id": "7713178504913167743",
+      "duration_sec": 45,
+      "likes": 46001,
+      "comments": 1142,
+      "shares": 13051,
+      "collects": 13876,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/a61c0f6fd54ef2002aa2833c441fc245~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112825600&x-signature=yOPGCJYWSYCUPpi2loWBVyBidJY%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612170859590FE96DE40E6FA7860448",
+      "signature": "你的专属宝藏博主\n所有软件均可通过视频内的提示词获取\n提示词一般在视频后10s\n截图识别即可"
+    },
+    "note": "一白：有了这个谁还校园跑啊",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-17T09:00:09"
+  }
+]
