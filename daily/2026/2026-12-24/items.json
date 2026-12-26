@@ -1,0 +1,337 @@
+[
+  {
+    "id": "2ffc8e407bab",
+    "url": "https://www.douyin.com/video/7722527994750125050",
+    "source": "douyin",
+    "title": "南大开源 MiniSkydive：OpenAI Skydive 的开源替代项目",
+    "author": "为了起名脑袋炸",
+    "published": "2026-12-23 23:52",
+    "one_line": "南大开源 MiniSkydive，OSWorld-Verified 桌面任务成功率 47.2%，远超同类开源方案",
+    "summary": "南京大学多模态智能研究组在 GitHub 开源 MiniSkydive，定位为 OpenAI Skydive 的开源替代项目。团队公布的 OSWorld-Verified 桌面任务测试结果显示：MiniSkydive 成功率 47.2%，Freefall 为 19.2%，Open-Skydive 为 14.2%，在相同基座模型下 MiniSkydive 约为 Freefall 的 2.46 倍。项目支持 Mac、Windows、Linux，并提供安卓预览版，源码已公开。作者指出其与 OpenAI 官方 Skydive 的实时交互能力仍有差距，但已值得关注。",
+    "key_points": [
+      "南大多模态智能研究组开源 MiniSkydive，作为 OpenAI Skydive 的开源替代",
+      "OSWorld-Verified 桌面任务成功率：MiniSkydive 47.2%、Freefall 19.2%、Open-Skydive 14.2%",
+      "相同基座模型下，MiniSkydive 成功率约为 Freefall 的 2.46 倍",
+      "支持 Mac、Windows、Linux，另有安卓预览版，源码已公开",
+      "与 OpenAI 官方 Skydive 的实时交互能力仍有差距"
+    ],
+    "body": "## 视频简介\n\n呢喃nb！这下多少得尝尝咸淡了😍。呢喃发力了！\n南大多模态智能研究组在github上开源了MiniSkydive——OpenAI Skydive的开源替代项目\n在团队公布的测试中，复杂桌面任务成功率达到了 Freefall 的 2.46 倍\n根据南大团队公布的 OSWorld-Verified 桌面任务测试结果：\n▪️ MiniSkydive：47.2%\n▪️ Freefall：19.2%\n▪️ Open-Skydive：14.2%\n在相同基座模型下，MiniSkydive 表现相当亮眼。\n目前距离 OpenAI 官方 Skydive 的实时交互能力还有差距，但已经很值得关注了。\n支持 Mac、Windows、Linux，甚至还有安卓预览版\n项目源码已经公开\n仓库地址：https://github.com/MiG-NJU/MiniSkydive/\n#github #南京大学 #ai #skydive #多模态\n\n## 作者简介\n\n在校大学生，喜欢ai和科技，欢迎大家一起交流共同进步！\n交流QQ群：838525464\n抖音群在主页",
+    "tags": [
+      "抖音",
+      "AI Agent",
+      "桌面自动化",
+      "开源项目",
+      "多模态",
+      "OSWorld"
+    ],
+    "relevance": 4,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://github.com/MiG-NJU/MiniSkydive",
+        "type": "repo",
+        "name": "MiG-NJU/MiniSkydive",
+        "context": "简介中的链接",
+        "why": "文章核心介绍的开源项目仓库，包含源码与使用说明，可直接查看和试用。",
+        "importance": 3,
+        "id": "R1"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "OpenAI Skydive",
+        "type": "tool",
+        "why": "OpenAI 官方桌面交互智能体，MiniSkydive 的对标对象，文中称其实时交互能力仍领先。"
+      },
+      {
+        "name": "Freefall",
+        "type": "tool",
+        "why": "对比基线之一，OSWorld-Verified 成功率 19.2%。"
+      },
+      {
+        "name": "Open-Skydive",
+        "type": "tool",
+        "why": "对比基线之一，OSWorld-Verified 成功率 14.2%。"
+      },
+      {
+        "name": "OSWorld-Verified",
+        "type": "dataset",
+        "why": "用于评测桌面任务成功率的基准测试集。"
+      }
+    ],
+    "meta": {
+      "aweme_id": "7722527994750125050",
+      "likes": 252,
+      "comments": 22,
+      "shares": 92,
+      "collects": 142,
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ocAMavEwoRAiGif7A89B1KfRAaByECAIbAVrhr~noop.jpeg?lk3s=138a59ce&x-expires=1799485200&x-signature=32%2BLBeFvwUJrJfTHXQfrjstLjQ0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&biz_tag=pcweb_cover&l=20261226175725F94D27DA1FF5DD91DA5B",
+      "signature": "在校大学生，喜欢ai和科技，欢迎大家一起交流共同进步！\n交流QQ群：838525464\n抖音群在主页"
+    },
+    "note": "为了起名脑袋炸（图文）：呢喃nb！这下多少得尝尝咸淡了",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T18:01:07"
+  },
+  {
+    "id": "371ff41c534f",
+    "url": "https://weixin.qq.com/sph/AOkFqPWVNg",
+    "source": "sph",
+    "title": "nekodrop：让 Windows 原生出现在 iPhone 隔空投送中的开源工具",
+    "author": "10倍生产力-主页获取",
+    "published": "2026-12-23 22:24",
+    "one_line": "开源 nekodrop 让 Windows 接入 iPhone 隔空投送，实现无损快速传文件。",
+    "summary": "该视频介绍 GitHub 开源项目 nekodrop：它调用笔记本无线网卡，使 Windows 电脑原生出现在 iPhone 的隔空投送列表中，手机端无需安装任何软件，在相册选中照片或视频后点隔空投送即可发送到电脑，电脑回传文件可直接拖拽。项目上线半个月获得 4600 多 Star，宣称百兆视频约三秒传完，避免数据线、微信压缩画质和第三方工具两端安装的麻烦。除 iPhone 隔空投送外，还支持小米互传、OPPO、华为以及 LocalSend 等协议。",
+    "key_points": [
+      "调用笔记本无线网卡，让 Windows 原生出现在 iPhone 隔空投送列表中，手机端无需装软件",
+      "支持相册选图点隔空投送发送到电脑，电脑回传可直接拖拽",
+      "宣称百兆视频约三秒传完，避免微信压缩画质",
+      "项目上线半个月获 4600 多 Star",
+      "同时支持小米互传、OPPO、华为及 LocalSend 等传输协议"
+    ],
+    "body": "## 视频简介\n\n【424期】nekodrop 隔空投送 无损传视频教程\niPhone 配 Windows 传照片视频烦：数据线找不到，微信压画质，第三方还得两头开。GitHub 开源 nekodrop 半个月 4600 多 Star。调用笔记本无线网卡，让 Windows 原生出现在 iPhone 隔空投送里，手机不用装软件，相册选好点隔空投送就发电脑，回传直接拖，百兆视频三秒传完。也支持小米互传、OPPO、华为、LocalSend。#豆包工作 #NekoDrop #隔空投送 #Windows隔空投送 #手机电脑互传 #文件传输 #开源工具",
+    "tags": [
+      "微信视频号",
+      "豆包工作",
+      "NekoDrop",
+      "隔空投送",
+      "Windows隔空投送",
+      "手机电脑互传",
+      "文件传输",
+      "开源工具",
+      "Windows",
+      "iPhone"
+    ],
+    "relevance": 2,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://github.com/zheznanohana/nekodrop",
+        "type": "repo",
+        "name": "zheznanohana/nekodrop",
+        "context": "zheznanohana/nekodrop",
+        "why": "文中介绍的核心开源项目，可在 Windows 上实现 iPhone 隔空投送接收文件，值得直接查看源码与安装方式。",
+        "importance": 3,
+        "id": "R1"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "LocalSend",
+        "type": "tool",
+        "why": "跨平台局域网文件传输开源工具，nekodrop 兼容的传输协议之一。"
+      },
+      {
+        "name": "小米互传 / OPPO / 华为互传",
+        "type": "tool",
+        "why": "文中提到 nekodrop 同时支持的国产手机互传协议。"
+      }
+    ],
+    "meta": {
+      "likes": "680",
+      "collects": "4354",
+      "shares": "3595",
+      "comments": "77",
+      "cover": "https://finder.video.qq.com/251/20304/stodownload?encfilekey=KGDRibp2wkicL5Qyt6vsq26IBSm6FcGqgqqnlYt9tt0MlWyaeGHGFgrSHE4ylicsyM3n9eFfbtjLwKHeV9koibibSHQ&token=o3K9JoTic9IjT1X1e9lfgRu7xCOeops90lxR0GPIFNhibjhltlYibnEpg0uuVav5EoEFt4zR7eOjwrqpnyW3ttEMdRjGJknfq3Wsz58pgKCoHqPWUianAh7mzxhvoOtxB81KIfa5SshhJ0zwWh1vz9ZeIZ0PY51mpVLwWGBfme4flHd6Gdy6ViawtMtF3Ht17p1y3Iic4kjD8s55h0EqcIY0Qq8ibfJHJ0rLk6R&hy=SZ&idx=1&m=&scene=2&uzid=1&wxampicformat=503&picformat=200"
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T18:01:07"
+  },
+  {
+    "id": "dba27aaf73a0",
+    "url": "https://www.douyin.com/video/7722090525922315556",
+    "source": "douyin",
+    "title": "与8位顶尖科研人员交流后的AI科研三点建议",
+    "author": "AI余师傅",
+    "published": "2026-12-22 19:35",
+    "one_line": "建立RAG知识库、多任务管理、穷举法，是AI时代科研提效的三条路径。",
+    "summary": "该视频由AI余师傅发布，作者称与8位顶尖科研人员交流后，总结出AI时代科研的三点建议：一是建立RAG知识库，提升信息检索效率与结果可信度，节省时间成本；二是培养多任务管理能力，借助AI进行算法迁移，提高成果产出；三是采用穷举法，利用AI快速尝试多种方法，提高创新效率。内容偏经验分享，未涉及具体工具、模型或实现细节。",
+    "key_points": [
+      "建立RAG知识库可提高检索效率与可信度，降低时间成本",
+      "借助AI进行算法迁移，需要具备多任务管理能力",
+      "用穷举法让AI快速尝试多种方法，提升创新效率",
+      "内容为经验性建议，未给出具体工具或技术实现"
+    ],
+    "body": "## 视频简介\n\n我与8位top朋友交流后，决定抛弃碳基思维 #读博  #研究生  #ai  #研究生论文  #博士\n\n## 作者简介\n\n社科多方向尝试AI应用，欢迎交流👏\n国际关系专业👨‍🎓 时序预测方向🤖\n合作或交流都请联系AI4SS_2025，欢迎交流～\n\n## 章节要点\n\n与顶尖科研人员交流后，作者总结出三点建议：建立RAG知识库提高效率和可信度；具备多任务管理能力，利用AI进行算法迁移；采用穷举法，利用AI快速尝试多种方法。这些建议有助于在AI时代提高科研成果的质量和产出。\n\n- 00:01 **引言**\n- 00:48 **知识库**：建立RAG知识库，提高效率和可信度，节省时间成本。\n- 02:01 **多任务管理能力**：具备多任务管理能力，利用AI进行算法迁移，提高成果产出。\n- 02:43 **穷举法**：采用穷举法，利用AI快速尝试多种方法，提高创新效率。",
+    "tags": [
+      "抖音",
+      "AI科研",
+      "RAG",
+      "科研效率",
+      "AI应用",
+      "经验分享"
+    ],
+    "relevance": 2,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "description": "与顶尖科研人员交流后，作者总结出三点建议：建立RAG知识库提高效率和可信度；具备多任务管理能力，利用AI进行算法迁移；采用穷举法，利用AI快速尝试多种方法。这些建议有助于在AI时代提高科研成果的质量和产出。",
+      "aweme_id": "7722090525922315556",
+      "duration_sec": 206,
+      "likes": 5529,
+      "comments": 178,
+      "shares": 1035,
+      "collects": 3936,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/3ce9ed445ad787a39e95f0373179ea46~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113635600&x-signature=kUzUMNBf7aNboKXtdzga8OOIl54%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122617571703CFFB796C5E3051A9EB",
+      "signature": "社科多方向尝试AI应用，欢迎交流👏\n国际关系专业👨‍🎓 时序预测方向🤖\n合作或交流都请联系AI4SS_2025，欢迎交流～"
+    },
+    "note": "AI余师傅：我与8位top朋友交流后，决定抛弃碳基思维",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T18:01:07"
+  },
+  {
+    "id": "9bb58b8587f3",
+    "url": "https://x.com/mufeng25/status/2135683737165935071",
+    "source": "x",
+    "title": "作者整理的6家冷门外企招聘信息",
+    "author": "牧风 (@mufeng25)",
+    "published": "Wed Dec 23 10:27:36 +0000 2026",
+    "one_line": "作者分享6家冷门外企的在招岗位与福利，与AI主题无关",
+    "summary": "作者在求职期间整理了6家相对冷门的外企招聘信息：瑞士旅游公司Kuoni Tumlare（北京、成都、上海、广州，远程办公，英语要求）；理光Ricoh（北京朝阳等地，年假15天起，学历要求低）；Airbnb爱彼迎（北京技术岗位，远程办公与设备补贴）；Karla Otto（上海、香港，时尚艺术传播）；Wiley威力（北京、上海、武汉，混合办公，6-8月周五半天）；DNV挪威船级社（多个沿海城市，不打卡，每周两天居家）。作者认为这些外企福利较好、学历歧视少、对简历空窗期友好，且竞争相对不激烈。",
+    "key_points": [
+      "Kuoni Tumlare为瑞士B2B旅游外企，北京、成都、上海、广州在招，支持远程办公",
+      "理光Ricoh年假15天起，有交通、通讯、餐饮补贴，大专学历也有岗位",
+      "Airbnb爱彼迎目前仅北京有岗位，以远程为主并提供设备补贴",
+      "Wiley威力实行混合办公，每年6-8月周五只工作半天",
+      "DNV挪威船级社在多个沿海城市招聘，不打卡且每周可居家两天",
+      "作者认为外企对学历和简历空窗期更友好，部分岗位英语要求不高"
+    ],
+    "body": "我真的是太大方了，自己在找工作，还不忘分享给你们\n我找了一些冷门在招的外企岗位，整理了一下，别说我没想着你们\n\n1. Kuoni Tumlare\n是一家瑞士旅游外企，非常小众，竞争会小一些，\n专注B2B定制旅游，目的地管理和会展活动，\n对女性友好，员工70%都是女性，\n我看了官网的招聘岗位，北京在招，国内的其他城市成都、上海、广州都有在招岗位，远程办公，对英语有要求，具体的岗位要求自己去看\n官网：https://www.kuonitumlare.com/zh-CN/careers\n\n2. Ricoh理光\n办公设备和光学制造外企，主要做数码相机和光学仪器板块，\n在北京朝阳区有办公地，其他城市也有在招岗位，\n年假15天起，福利也不错，\n交通、通讯、餐饮方面都有补贴，还有年度旅游和一些健康活动，\n最重要的是对学历要求低，大专也有很多岗位在招，现在找工作卷成这样还没有学历歧视你就说牛不牛吧\n官网：https://www.ricoh.com.cn/about/joinus/\n公众号 理光中国招聘，自己去看岗位详细信息\n\n3. Airbnb爱彼迎\n全球在线住宿和体验服务外企，在国内有运营、技术、工程团队，\n在招岗位少，目前北京有岗位，其他城市没有，\n更多是远程模式，远程办公还有设备补贴，\n年假15天还有爱彼迎的专属旅游福利和津贴，\n具体岗位信息公众号 爱彼迎技术团队 自己去看\n\n4.Karla Otto\n时尚与艺术传播外企，核心业务是时装秀统筹、形象广告、品牌发布会和艺人相关拍摄传播，\n在北京朝阳区有公司，但是北京没有在招岗位，上海和香港有在招岗位，\n日常工作中能接触大量时装秀、品牌活动和艺人拍摄项目，有摄影技术和相关工作经验的享福了\n官网：https://careers.karlaotto.com/jobs\n\n5. Wiley威力\n全球学术出版和教育服务外企，\n北京、上海、武汉有岗位，\n混合办公模式，每年6-8月周五只工作半天，\n提供冥想与健身课程，有Wiley在线图书馆和期刊员工专属资源\n官网：https://mvc.wiley.cn/\n\n6. DNV挪威船级社\n是一家认证、检测类的外企，\n在北京、上海、天津、广州、深圳、威海、舟山、青岛、大连等等好多沿海城市都有岗位，而且全职、兼职岗位都有，具体岗位信息自己去官网看，\n上下班不打卡，每周还能两天居家办公，\n提供免费自助午餐，比较重视人才发展\n官网：https://jobs.dnv.com/locations/china\n\n外企不仅福利好，学历歧视也没那么严重，而且对简历上的gap空窗期很友好，我也是失业很久了，而且有些岗位对英语要求也没那么高，\n\n另外我找的这些外企更是冷门中的冷门，岗位竞争没那么激烈，我准备先收拾一下简历看着投几个，知道你们都失业还想着分享给你们，怎么样够可以吧，给我整点儿流量不过分吧🌚",
+    "tags": [
+      "X",
+      "外企招聘",
+      "求职",
+      "远程办公",
+      "职场福利",
+      "非技术内容"
+    ],
+    "relevance": 1,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://www.kuonitumlare.com/zh-CN/careers",
+        "type": "website",
+        "name": "Kuoni Tumlare 招聘页",
+        "context": "kuonitumlare.com/zh-CN/careers",
+        "why": "瑞士B2B旅游外企官方招聘入口，可查看北京、成都、上海、广州的岗位要求。",
+        "importance": 1,
+        "id": "R1"
+      },
+      {
+        "url": "https://www.ricoh.com.cn/about/joinus/",
+        "type": "website",
+        "name": "理光中国招聘页",
+        "context": "ricoh.com.cn/about/joinus/",
+        "why": "理光中国官方招聘页面，可查看北京朝阳等地岗位及学历要求。",
+        "importance": 1,
+        "id": "R2"
+      },
+      {
+        "url": "https://careers.karlaotto.com/jobs",
+        "type": "website",
+        "name": "Karla Otto 招聘页",
+        "context": "careers.karlaotto.com/jobs",
+        "why": "时尚与艺术传播外企的官方职位列表，含上海、香港岗位。",
+        "importance": 1,
+        "id": "R3"
+      },
+      {
+        "url": "https://mvc.wiley.cn/",
+        "type": "website",
+        "name": "Wiley 中国招聘页",
+        "context": "mvc.wiley.cn",
+        "why": "学术出版外企Wiley的中国招聘入口，可查看北京、上海、武汉岗位。",
+        "importance": 1,
+        "id": "R4"
+      },
+      {
+        "url": "https://jobs.dnv.com/locations/china",
+        "type": "website",
+        "name": "DNV 中国职位页",
+        "context": "jobs.dnv.com/locations/china",
+        "why": "挪威船级社在中国的职位列表，覆盖多个沿海城市。",
+        "importance": 1,
+        "id": "R5"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "Airbnb 爱彼迎技术团队（公众号）",
+        "type": "website",
+        "why": "文中提到通过该公众号查看爱彼迎北京技术岗位信息，但未提供链接。"
+      },
+      {
+        "name": "理光中国招聘（公众号）",
+        "type": "website",
+        "why": "文中提到通过该公众号查看理光岗位详情，但未提供链接。"
+      }
+    ],
+    "meta": {
+      "likes": 1304,
+      "retweets": 171,
+      "views": 76576
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T18:01:07"
+  },
+  {
+    "id": "540611c387a1",
+    "url": "https://www.bilibili.com/video/BV128UZzmEmy",
+    "source": "bilibili",
+    "title": "用GPT6.3ASTRA三天做出一战卡牌游戏（B站视频）",
+    "author": "白米好甜",
+    "published": "2026-12-21",
+    "one_line": "视频简介仅含群号，无实质信息",
+    "summary": "该B站视频标题称作者用GPT6.3ASTRA在三天内做出一款一战题材卡牌游戏，但页面正文只有一句讨论群号，未提供模型使用方式、开发流程、游戏玩法或代码等任何可提取信息，无法据此判断其真实性或技术细节。",
+    "key_points": [
+      "标题声称用GPT6.3ASTRA三天完成一战卡牌游戏",
+      "正文仅提供讨论群号，无开发细节",
+      "未提供游戏链接、代码或演示信息"
+    ],
+    "body": "## 视频简介\n\n讨论群组（q）644687544",
+    "tags": [
+      "B站",
+      "AI编程",
+      "游戏开发",
+      "卡牌游戏",
+      "B站视频"
+    ],
+    "relevance": 2,
+    "is_valid": false,
+    "invalid_reason": "正文仅有视频简介和讨论群号，无任何关于模型、开发过程或游戏内容的具体信息，属于内容缺失。",
+    "resources": [],
+    "mentioned": [
+      {
+        "name": "GPT6.3ASTRA",
+        "type": "model",
+        "why": "标题中声称用于生成游戏的模型，但正文未提供任何说明或链接"
+      }
+    ],
+    "meta": {
+      "duration_sec": 77,
+      "category": "",
+      "views": 22265,
+      "likes": 811,
+      "cover": "http://i2.hdslb.com/bfs/archive/c32bc3cc441fc12c87ee7298dec6d214065a3abf.jpg"
+    },
+    "note": "用GPT6.3ASTRA三天做出来的一战卡牌游戏",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T18:01:07"
+  }
+]
