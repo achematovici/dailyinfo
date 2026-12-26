@@ -1,42 +1,44 @@
 ---
-title: MATLAB 科研绘图美化教程：折线图、误差棒、拟合、柱状图等改法
+title: MATLAB 科研绘图美化教程：折线图、误差棒、柱状图等常见图表的专业配色与属性设置
 url: https://mp.weixin.qq.com/s/nk4gFhyGbDt2ddzugOsSOg?nwr_flag=1#wechat_redirect
 source: wechat
 author: slandarer随笔
 published: 2026-11-01 23:28
-relevance: 1
+relevance: 4
 tags:
 - 微信
 - MATLAB
 - 科研绘图
 - 数据可视化
-- 教程
-- 代码示例
+- 论文配图
+- 代码教程
 valid: true
 analyzer: llm
-processed_at: '2026-12-17T08:59:41'
+processed_at: '2026-12-26T19:11:43'
 ---
 
-# MATLAB 科研绘图美化教程：折线图、误差棒、拟合、柱状图等改法
+# MATLAB 科研绘图美化教程：折线图、误差棒、柱状图等常见图表的专业配色与属性设置
 
-> 通过自定义图形对象属性，让 MATLAB 默认工业风图表变得美观专业。
+> 通过统一配色、字体、线宽与网格等属性，把 MATLAB 默认工业风图表改成专业科研风格。
 
-来源：[wechat](https://mp.weixin.qq.com/s/nk4gFhyGbDt2ddzugOsSOg?nwr_flag=1#wechat_redirect) · 作者：slandarer随笔 · 发布：2026-11-01 23:28 · 相关度：★☆☆☆☆
+来源：[wechat](https://mp.weixin.qq.com/s/nk4gFhyGbDt2ddzugOsSOg?nwr_flag=1#wechat_redirect) · 作者：slandarer随笔 · 发布：2026-11-01 23:28 · 相关度：★★★★☆
 
-标签：`微信` `MATLAB` `科研绘图` `数据可视化` `教程` `代码示例`
+标签：`微信` `MATLAB` `科研绘图` `数据可视化` `论文配图` `代码教程`
 
 ## 摘要
 
-文章针对 MATLAB 默认绘图偏工业风的问题，给出折线图、误差棒、曲线拟合、面积图、柱状图、带误差棒柱状图、带误差棒和散点柱状图、曲面图、填充等高线图、相关性热力图、无向网络图等 11 类图表的“不烧心”改法。核心思路是统一设置 LineWidth、MarkerSize、MarkerEdgeColor、FontSize、FontName、TickLength、GridAlpha 等属性，配合自定义 RGB 配色表、MarkerIndices 稀疏标记、置信带阴影、显著性星号标注与节点度数映射等技巧，并附完整可运行代码。
+文章面向科研绘图场景，指出 MATLAB 默认图形属性偏工业风，但图形对象属性高度可自定义且命名一致，掌握套路即可显著提升美观度。作者以折线图、误差棒、曲线拟合、面积图、柱状图、带误差棒柱状图、带误差棒与散点柱状图、曲面图、填充等高线图、相关性热图、无向网络图为例，逐一给出原始数据、默认绘图代码与美化后代码。核心手法包括：自定义 RGB 配色列表、设置 Times New Roman 字体与字号、加粗线条与标记、稀疏化标记点、开启虚线网格并降低透明度、用 LaTeX 解释器渲染图例与标题、在拟合图中标注 R² 与 p 值、在热图中叠加显著性星号等。文末提供 Gitee 代码仓库。
 
 ## 要点
 
-- 统一通过 props 字典设置 LineWidth、MarkerSize、MarkerEdgeColor 等通用属性，可批量美化所有图形对象。
-- 使用自定义 RGB 配色表 CList 替代默认配色，并用 MarkerIndices 控制标记密度避免过密。
-- 曲线拟合图用 fitlm 计算 95% 置信带，以 fill 绘制半透明阴影，并在图中标注 R² 与 p 值。
-- 柱状图通过循环设置 bHdl(k).FaceColor 逐柱着色，误差棒用 XEndPoints 对齐并加粗。
-- 热力图用 imagesc 配合显著性阈值（0.05/0.01/0.001）标注星号，并按数值灰度自动选择文字颜色。
-- 网络图用 degree 计算节点度数，映射到 MarkerSize 与 NodeCData 实现节点大小与颜色编码。
+- 统一使用自定义 RGB 配色列表（如 [102,173,194; 36,59,66; 232,69,69] 等）替代默认配色，是提升观感的首要手段。
+- 通过 set(ax, ...) 统一设置 FontName 为 Times New Roman、FontSize 14~15、LineWidth 1.5、TickLength、GridLineStyle 与 GridAlpha 等坐标区属性。
+- 折线图用 MarkerIndices 控制标记稀疏度，避免数据点过密；图例与标题使用 Interpreter 为 latex 渲染数学公式。
+- 曲线拟合图用 fitlm 与 predict 计算 95% 置信带，用 fill 绘制半透明阴影，并在图中标注 R² 与 p 值。
+- 柱状图系列通过循环设置 bHdl(k).FaceColor，并配合 errorbar 与抖动散点（jitter）展示分布。
+- 热图用 imagesc 加 clim([-1,1]) 与插值加密 colormap，并按 p<0.05/0.01/0.001 叠加 *、**、*** 显著性标记。
+- 网络图用 degree 计算节点度数，映射 MarkerSize 与 NodeCData，并用 winter 配色。
+- 全部示例代码汇总在 Gitee 仓库 slandarer/matlab-bsx。
 
 ## 提取正文
 
@@ -580,9 +582,9 @@ set(ax.XLabel, 'String', '$N = 500$ nodes, $K = 25$, and $\beta = 0.15$', ...
 
 | 重要度 | 类型 | 资源 | 说明 |
 | --- | --- | --- | --- |
-| ★★★ | 代码仓库 | **[slandarer/matlab-bsx](https://gitee.com/slandarer/matlab-bsx)** | 作者提供的 Gitee 仓库，包含文中所有美化绘图代码，可直接复用。 |
+| ★★★ | 代码仓库 | **[slandarer/matlab-bsx](https://gitee.com/slandarer/matlab-bsx)** | 文章全部美化绘图示例代码的 Gitee 仓库，可直接复用配色与属性设置模板。 |
 
 ### 文中提及（无链接）
 
-- **fitlm**（工具/软件包）：MATLAB 内置线性回归拟合函数，文中用于曲线拟合与置信带计算。
-- **WattsStrogatz**（工具/软件包）：文中用于生成 Watts-Strogatz 小世界网络图的示例函数。
+- **fitlm / predict（MATLAB 统计工具箱）**（工具/软件包）：用于曲线拟合与 95% 置信带计算，是拟合图示例的核心函数。
+- **WattsStrogatz 网络生成函数**（工具/软件包）：文中用于生成 Watts-Strogatz 小世界网络数据，作为网络图示例的输入。
