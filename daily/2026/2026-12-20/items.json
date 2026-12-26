@@ -1,0 +1,407 @@
+[
+  {
+    "id": "c768726c667c",
+    "url": "https://x.com/munaguovuo/status/2134298559050850386",
+    "source": "x",
+    "title": "学习通自动化工具 chaoxing-toolkit：AI 自动答题",
+    "author": "munaguo (@munaguovuo)",
+    "published": "Sat Dec 19 14:43:24 +0000 2026",
+    "one_line": "开源脚本可自动播放视频、跳过任务点，并用 DeepSeek 或自建题库自动答题",
+    "summary": "一条推文推荐了 GitHub 开源项目 chaoxing-toolkit。据描述，该脚本可自动播放学习通视频、自动跳过任务点，并自动完成测验、作业和考试；答题方式有两种：接入 DeepSeek 现场解题，或使用自建题库比对答案。推文未提供技术细节、安装说明或效果验证，仅给出仓库链接，属于简短推荐。",
+    "key_points": [
+      "脚本可自动播放视频并跳过任务点",
+      "支持自动完成测验、作业与考试",
+      "答题支持两种模式：接入 DeepSeek 现场解题，或自建题库比对答案",
+      "项目以 GitHub 开源仓库形式发布，推文未提供技术细节与验证数据"
+    ],
+    "body": "我又发现一个好东西，学习通AI自动考试答题。\n\n脚本一开，视频自动播，任务点自动跳，测验作业考试，AI直接给你答完。\n\n接DeepSeek现场解题，或者自建题库对答案，二选一。\n\n不说了 我装去了\n\nhttps://github.com/pang-qin/chaoxing-toolkit",
+    "tags": [
+      "X",
+      "开源工具",
+      "自动化脚本",
+      "AI答题",
+      "DeepSeek",
+      "学习通"
+    ],
+    "relevance": 3,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://github.com/pang-qin/chaoxing-toolkit",
+        "type": "repo",
+        "name": "pang-qin/chaoxing-toolkit",
+        "context": "github.com/pang-qin/chaox…",
+        "why": "推文介绍的核心开源项目，提供学习通视频、任务点与答题自动化的脚本实现。",
+        "importance": 3,
+        "id": "R1"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "DeepSeek",
+        "type": "model",
+        "why": "脚本可接入的大模型，用于现场解答测验与考试题目。"
+      }
+    ],
+    "meta": {
+      "likes": 69,
+      "retweets": 3,
+      "views": 6526
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:40"
+  },
+  {
+    "id": "92b1b3dbdce1",
+    "url": "https://x.com/deshiou0604/status/2134222140278964351",
+    "source": "x",
+    "title": "某大厂人才计划 AI Agent 岗位一二面面经（纯问题版）",
+    "author": "joye (@deshiou0604)",
+    "published": "Sat Dec 19 09:39:44 +0000 2026",
+    "one_line": "作者分享某大厂 Agent 岗位一二面经历，强调面试内容更新极快、偏重基础。",
+    "summary": "作者在 X 上分享今年 6 月参加国内某大厂人才计划 Agent 岗位的一二面经历，以纯问题形式呈现。作者表示，大厂面试相对八股化，会考较多基础知识，部分问题当时未能答好，事后专门补了基础。面试结果是一面通过、隔天约二面、二面未通过。作者认为大厂与初创公司面试各有价值，并提醒 Agent 面试内容更新以周为单位，需持续跟进。文末还列出其他几份 Agent 面经（Web3 人才计划、海外设计 Agent、小初创 founder 聊天合集）供粉丝选择。",
+    "key_points": [
+      "面试时间为今年 6 月，形式为纯问题版一二面面经",
+      "大厂 Agent 面试偏八股化，重点考察基础知识",
+      "结果：一面通过，隔天约二面，二面未通过",
+      "作者建议持续更新知识，Agent 面试内容以周为单位迭代",
+      "作者另有多份 Agent 面经（Web3、海外设计 Agent、初创 founder 聊天）待分享"
+    ],
+    "body": "国内某大厂人才计划agent面经来了！一二面一起, 纯问题版, 面试时间是今年的6月, 大家需要注意, 毕竟agent面试的更新真的是以周为单位的~\n\n这里的话, 他的问题其实首先有一些确实是我之前那段时间还没有回答好🤡. 然后呢, 大厂的面试嘛, 可能还是相对比较类似八股化, 还是会考很多的基础. 不过这一次的面试虽然最后是一面过了, 然后隔天就约二面, 二面挂了, 但是我觉得他的很多这种考基础的问题对我来讲还是很有帮助的, 我当时也是回去好好补了一些基础的. 只能说大厂的面试跟初创的面试都各自有各自的好处吧\n\n> 引用 @deshiou0604: 粉丝想要，粉丝得到！\n\n我手上有今年的几个不错的agent面经可以拿来复盘，你们想先看哪个？\n1.  某大厂人才计划agent（一二面❌\n2. 某web3人才计划agent（一二三面❌\n3. 某海外设计agent（一二三面✅\n4. 小初创founder聊天合集\n\n大家可以直接回复数字🔥",
+    "tags": [
+      "X",
+      "AI Agent",
+      "面试经验",
+      "大厂招聘",
+      "LLM 应用",
+      "职业发展"
+    ],
+    "relevance": 3,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "likes": 492,
+      "retweets": 65,
+      "views": 23243
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:40"
+  },
+  {
+    "id": "7b91cabd0e21",
+    "url": "https://x.com/halfxai/status/2134229555435258362",
+    "source": "x",
+    "title": "0元获取美国大学学生身份与.edu邮箱的8个渠道整理",
+    "author": "half (@halfxai)",
+    "published": "Sat Dec 19 10:09:12 +0000 2026",
+    "one_line": "整理8个免学费获取真实.edu邮箱或教育后缀邮箱的渠道",
+    "summary": "文章整理了8个声称可在2026年底免费获取美国大学学生身份或教育后缀邮箱的渠道。前4个为社区大学申请通道：Atlantic Cape、Otero College、Northampton、Maricopa，均称免申请费、不选课即可获得学生ID、录取信及真实.edu邮箱，其中Northampton约2-3小时下发，Maricopa提供Google教育版套件但需美国节点与Duo验证。后4个为临时教育邮箱与免费教育域名：DuckMail（.edu.kg，带免费API）、1TempMail EDU（.edu.kg，7天有效期）、EduTempMail（.edu.gr，中文界面）、nic.eu.org（可申请edu.eu.org三级域并接入Cloudflare自建邮局）。文章称这些渠道可用于通过SheerID等学生身份验证，并建议用Muse自动批量处理验证码。",
+    "key_points": [
+      "Atlantic Cape与Otero College使用Ellucian招生系统，免申请费、不选课即0元，1-2天可获真实.edu邮箱与学生ID",
+      "Northampton社区大学提交后约2-3小时下发学生ID、用户名和.edu邮箱",
+      "Maricopa社区大学提供完整Google教育版套件，但需美国节点激活并绑定Duo验证",
+      "DuckMail与1TempMail提供.edu.kg临时邮箱，DuckMail自带免费无鉴权API可自动接验证码",
+      "nic.eu.org可免费申请edu.eu.org三级域名，接入Cloudflare后可自建别名邮局",
+      "文章称这些渠道可用于通过SheerID等学生身份验证，并建议用Muse自动批量处理验证码"
+    ],
+    "body": "卧槽，全网花钱买 .edu 的都亏大了，2026 年底依然有 0 元白嫖真实美国大学学生身份的野路子 🤯🔥\n\n不交学费不办签证，学生 ID 和录取信照样下发，把目前实测能用的8个渠道全理清了 👇\n\n1️⃣ Atlantic Cape 社区大学（新泽西州）\n开放录取免申请费，选 Foreign Student (not F1) 避开押金且不选课即 0 元，1 到 2 天拿真实 student.atlanticcape.e du 邮箱、学生 ID 和录取信冲 SheerID。\nhttps://atlantic.elluciancrmrecruit.com/Apply\n\n2️⃣ Otero College（科罗拉多州）\n同款 Ellucian 招生系统免申请费，流程一致不选课不花钱，可作真实 .edu 邮箱与学籍的备用通道。\nhttps://ojc.elluciancrmrecruit.com/Apply/Account/Login?ReturnUrl=%2fApply%2f\n\n3️⃣ Northampton 社区大学（宾夕法尼亚州）\n挂美国节点用 Gmail 申请首次入学，提交后约 2 到 3 小时极速下发学生 ID、用户名和真实 .edu 邮箱。\nhttps://www.northampton.edu/\n\n4️⃣ Maricopa 社区大学（亚利桑那州）\n自带完整 Google 教育版套件的 @maricopa.edu 邮箱，需美国节点激活并绑 Duo 验证，适合重度谷歌生态。\nhttps://www.maricopa.edu/become-student\n\n5️⃣ DuckMail 临时教育邮局\n免注册秒开 .edu.kg 邮箱，自带免费无鉴权 API 可直接喂给 Muse 自动批量接验证码，适合过普通后缀校验。\nhttps://duckmail.sbs/\n\n6️⃣ 1TempMail EDU\n免注册一键生成 .edu.kg 临时邮箱，7 天有效期且自动刷新收件箱，零门槛应对 Notion 或常规试用注册。\nhttps://www.1tempmail.com/edu-mail/\n\n7️⃣ EduTempMail（中文界面）\n打开即用的 .edu.gr 临时收件箱，纯中文界面操作无门槛，适合短时接验证码。\nhttps://tempmail.edu.gr/zh/\n\n8️⃣ http://nic.eu.org 免费教育三级域\n可申请免费的 http://edu.eu.org 域名，过审后接入 Cloudflare 路由就能无限自建专属 @xxx.edu.eu.org 别名邮局。\nhttps://nic.eu.org/\n\n以前被黄牛割韭菜还怕随时封号，现在按通道填表 0 元直出真实学籍\n\n懒得自己挨个填表？整篇丢给 Muse，让它帮你挑好通道直接跑流程 👇",
+    "tags": [
+      "X",
+      "教育邮箱",
+      "学生身份验证",
+      "临时邮箱",
+      "免费域名",
+      "AI Agent"
+    ],
+    "relevance": 2,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://www.northampton.edu/",
+        "type": "website",
+        "name": "Northampton Community College",
+        "context": "northampton.edu",
+        "why": "文中称提交申请后约2-3小时即可下发学生ID与真实.edu邮箱的社区大学通道。",
+        "importance": 2,
+        "id": "R1"
+      },
+      {
+        "url": "https://www.maricopa.edu/become-student",
+        "type": "website",
+        "name": "Maricopa Community Colleges 入学申请",
+        "context": "maricopa.edu/become-student",
+        "why": "提供带Google教育版套件的@maricopa.edu邮箱，需美国节点与Duo验证。",
+        "importance": 2,
+        "id": "R2"
+      },
+      {
+        "url": "https://duckmail.sbs/",
+        "type": "website",
+        "name": "DuckMail",
+        "context": "duckmail.sbs",
+        "why": "免注册的.edu.kg临时邮箱，自带免费无鉴权API，适合自动化接验证码。",
+        "importance": 2,
+        "id": "R3"
+      },
+      {
+        "url": "http://nic.eu.org",
+        "type": "website",
+        "name": "nic.eu.org",
+        "context": "nic.eu.org",
+        "why": "可免费申请edu.eu.org三级域名，接入Cloudflare后自建别名邮局。",
+        "importance": 2,
+        "id": "R6"
+      },
+      {
+        "url": "https://www.1tempmail.com/edu-mail/",
+        "type": "website",
+        "name": "1TempMail EDU",
+        "context": "1tempmail.com/edu-mail/",
+        "why": "一键生成.edu.kg临时邮箱，7天有效期并自动刷新收件箱。",
+        "importance": 1,
+        "id": "R4"
+      },
+      {
+        "url": "https://tempmail.edu.gr/zh/",
+        "type": "website",
+        "name": "EduTempMail",
+        "context": "tempmail.edu.gr/zh/",
+        "why": "中文界面的.edu.gr临时收件箱，打开即用。",
+        "importance": 1,
+        "id": "R5"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "Atlantic Cape Community College",
+        "type": "website",
+        "why": "新泽西州社区大学，文中称免申请费、不选课即0元获取真实.edu邮箱与学生ID。"
+      },
+      {
+        "name": "Otero College",
+        "type": "website",
+        "why": "科罗拉多州社区大学，使用Ellucian招生系统，可作.edu邮箱备用通道。"
+      },
+      {
+        "name": "SheerID",
+        "type": "tool",
+        "why": "学生身份验证服务，文中称可用上述.edu邮箱通过验证。"
+      },
+      {
+        "name": "Muse",
+        "type": "tool",
+        "why": "文中建议用其自动挑选通道并批量处理验证码流程。"
+      }
+    ],
+    "meta": {
+      "likes": 1878,
+      "retweets": 260,
+      "views": 193602
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:40"
+  },
+  {
+    "id": "5b3e2d7dff61",
+    "url": "https://x.com/heydengai/status/2134250432142725156",
+    "source": "x",
+    "title": "Swarmholler：Anna's Archive 的离线版开源项目",
+    "author": "小邓同学 (@heydengai)",
+    "published": "Sat Dec 19 11:32:10 +0000 2026",
+    "one_line": "1.71GB 本地检索 1186 万条图书记录，联网按需下载。",
+    "summary": "推文介绍开源项目 Swarmholler：在 Anna's Archive 关停后，有人将其做成离线版。该项目仅需 1.71GB 空间即可在本地检索 1186 万条图书记录。其设计思路是目录存于本地硬盘、书籍文件由全球网友的硬盘共同提供，支持断网搜索、联网后按需下载，从而降低对单一网站存续的依赖。",
+    "key_points": [
+      "开源项目 Swarmholler 是 Anna's Archive 关停后的离线替代方案",
+      "仅需 1.71GB 即可在本地检索 1186 万条图书记录",
+      "目录存本地、书籍由全球网友节点提供，断网可搜、联网按需下载",
+      "依赖 P2P 做种，风险从网站被关转为节点离线"
+    ],
+    "body": "Anna’s Archive 刚关停没几天，就有人把它做成了离线版。\n\n开源项目 Swarmholler，只需 1.71GB，就能在本地检索 1186 万条图书记录。\n\nhttps://github.com/emberian/swarmholler\n\n更有意思的是它的设计。\n\n目录存在你的硬盘里，书存在全球网友的硬盘里。断网搜书，联网按需下载。\n\n以前找书，怕网站被关。\n\n以后找书，怕最后一个做种的哥们关机。😂",
+    "tags": [
+      "X",
+      "开源项目",
+      "离线检索",
+      "P2P",
+      "电子书",
+      "Anna's Archive"
+    ],
+    "relevance": 2,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://github.com/emberian/swarmholler",
+        "type": "repo",
+        "name": "emberian/swarmholler",
+        "context": "github.com/emberian/swarm…",
+        "why": "文中介绍的核心开源项目，提供 1186 万条图书记录的本地离线检索与按需下载能力。",
+        "importance": 3,
+        "id": "R1"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "Anna's Archive",
+        "type": "website",
+        "why": "被关停的图书影子图书馆，Swarmholler 的离线版数据来源与背景。"
+      }
+    ],
+    "meta": {
+      "likes": 9123,
+      "retweets": 1656,
+      "views": 254955
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:40"
+  },
+  {
+    "id": "cdcbe7410e78",
+    "url": "https://x.com/GaryLee1314/status/2134450339189510449",
+    "source": "x",
+    "title": "程序员自建 CF 优选 VPN 节点的一键工具",
+    "author": "Gary｜AI Dev (@GaryLee1314)",
+    "published": "Sun Dec 20 00:46:31 +0000 2026",
+    "one_line": "作者推出自建 CF 优选节点的一键工具，宣称几分钟即可完成部署。",
+    "summary": "作者以程序员身份主张自建 VPN 节点比付费机场更省钱、隐私更可控，并称自己长期使用 Cloudflare 优选（CF 优选）方案，稳定性不逊于付费服务。针对非技术用户上手门槛高的问题，作者将该方案封装为一键工具，用户按引导点击几步即可在数分钟内完成节点搭建。文中未披露具体技术细节、协议、节点数量或实测数据，仅给出工具入口链接，整体属于工具推广性质的内容。",
+    "key_points": [
+      "作者主张自建节点免费且隐私更可控，稳定性不输付费机场",
+      "方案基于 Cloudflare 优选（CF 优选）搭建",
+      "工具定位为降低门槛，非技术用户几分钟内可完成部署",
+      "文中未提供协议、性能或安全性的具体技术细节与实测数据"
+    ],
+    "body": "作为一个程序员，怎么可能会为 VPN 节点付费？\n\n自己捏着节点，免费不说，隐私也踏实。我一直用自己搭的 CF 优选，日常跑起来比不少付费机场还稳。\n\n以前非技术出身的确实折腾不起。现在我把它做成了一键工具，照着点几下，几分钟就能用上自己搭建的节点。\n\nhttps://harbor.garywithmilo.ccwu.cc",
+    "tags": [
+      "X",
+      "VPN",
+      "Cloudflare优选",
+      "自建节点",
+      "一键部署",
+      "隐私"
+    ],
+    "relevance": 2,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://harbor.garywithmilo.ccwu.cc",
+        "type": "website",
+        "name": "harbor.garywithmilo.ccwu.cc",
+        "context": "harbor.garywithmilo.ccwu.cc",
+        "why": "文中介绍的一键自建 CF 优选节点工具入口，可了解其部署流程与可用性。",
+        "importance": 3,
+        "id": "R1"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "Cloudflare 优选（CF 优选）",
+        "type": "tool",
+        "why": "作者自建节点所依赖的 Cloudflare IP 优选方案，是整套部署的核心技术基础。"
+      }
+    ],
+    "meta": {
+      "likes": 8658,
+      "retweets": 701,
+      "views": 2585178
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:40"
+  },
+  {
+    "id": "1f3b12b05f63",
+    "url": "https://x.com/facaishijia/status/2134323371470942613",
+    "source": "web",
+    "title": "X 页面提示需启用 JavaScript（无正文内容）",
+    "author": "",
+    "published": "2026-01-01",
+    "one_line": "该页面仅为 X 的 JavaScript 提示页，无有效信息。",
+    "summary": "",
+    "key_points": [],
+    "body": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.\n\nHelp Center\n\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+    "tags": [
+      "X"
+    ],
+    "relevance": 1,
+    "is_valid": false,
+    "invalid_reason": "页面为 X（Twitter）的 JavaScript 未启用提示页，正文无任何实质内容，属于内容缺失/错误页。",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "sitename": "x.com",
+      "fetched_via": "http",
+      "fallback_from": "x"
+    },
+    "note": "",
+    "status": "partial",
+    "error": "疑似被反爬拦截; x 抽取失败: HTTP 404: https://api.fxtwitter.com/facaishijia/status/2134323371470942613",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:40"
+  },
+  {
+    "id": "1aee0bd05334",
+    "url": "https://www.douyin.com/video/7719508122260068330",
+    "source": "douyin",
+    "title": "校企联培工程硕士真实现状（抖音短视频）",
+    "author": "浅许",
+    "published": "2026-12-15 20:34",
+    "one_line": "短视频分享校企联培工程硕士培养体系割裂的读研体验，与AI主题无关。",
+    "summary": "该内容为抖音短视频的文字简介，作者为清华集成电路方向研三学生，分享校企联培工程硕士的真实情况：培养体系不成熟，学校与企业两套体系割裂，学生面临科研资源不足、实验推进困难、考勤严格等问题，建议报考前向学长学姐了解情况并持续复盘调整。全文为个人经验分享，未涉及大模型、AI Agent或开源工具等技术内容。",
+    "key_points": [
+      "校企联培工程硕士培养体系不成熟，学校与企业两套体系割裂",
+      "学生面临科研资源不足、实验推进困难、考勤严格等问题",
+      "建议报考前向学长学姐了解情况，打破信息差",
+      "选择后需不断复盘与调整"
+    ],
+    "body": "## 视频简介\n\n校企联培工程硕士真实现状 #校企联培 #工程硕士 #专硕 #工科 #研究生\n\n## 作者简介\n\n清华ic研三｜秋招多家SSP+ | 数字芯片设计\n读研心得｜个人成长｜理性反焦虑\n人生是体验，我们都要天天开心哦🥰\n\n## 章节要点\n\n清华三年制专硕分享了校企联培工程硕士的真实现状。该项目培养体系不成熟，学校和企业两套体系割裂，导致学生在科研和实习方面面临诸多困难。建议报考前向学长学姐了解情况，打破信息差，同时在选择后不断复盘与调整。\n\n- 00:00 **引言**\n- 00:20 **校企联培的现状**：校企联培工程硕士培养体系不成熟，学校和企业两套体系割裂，学生处于两难境地，面临科研资源不足、实验推进困难、考勤严格等问题。\n- 06:05 **个人建议**：建议报考前向学长学姐了解情况，打破信息差，同时在选择后不断复盘与调整。",
+    "tags": [
+      "抖音",
+      "校企联培",
+      "工程硕士",
+      "专硕",
+      "工科",
+      "研究生",
+      "读研经验",
+      "非技术内容"
+    ],
+    "relevance": 1,
+    "is_valid": false,
+    "invalid_reason": "内容为抖音短视频的简介与章节要点，主题是校企联培工程硕士的读研体验，与大模型/LLM、AI Agent、开源工具无关，且无任何可提取的技术资源或有效信息。",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "description": "清华三年制专硕分享了校企联培工程硕士的真实现状。该项目培养体系不成熟，学校和企业两套体系割裂，导致学生在科研和实习方面面临诸多困难。建议报考前向学长学姐了解情况，打破信息差，同时在选择后不断复盘与调整。",
+      "aweme_id": "7719508122260068330",
+      "duration_sec": 415,
+      "likes": 2210,
+      "comments": 131,
+      "shares": 694,
+      "collects": 798,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/38fb84b5830bd7515944a391e3eb04ae~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113635600&x-signature=n8jq%2FfKDa%2BBeNtxYI6nIqjabQtE%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122617542906AE8FF06C9EE3502B91",
+      "signature": "清华ic研三｜秋招多家SSP+ | 数字芯片设计\n读研心得｜个人成长｜理性反焦虑\n人生是体验，我们都要天天开心哦🥰"
+    },
+    "note": "浅许：校企联培工程硕士真实现状 #校企联培",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:40"
+  }
+]
