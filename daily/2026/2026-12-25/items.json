@@ -1,0 +1,454 @@
+[
+  {
+    "id": "7c12a842ad81",
+    "url": "https://x.com/callmeWickthty/status/2136031631249183112",
+    "source": "x",
+    "title": "抖音小站 AI 小游戏开发开源工具与灵感网站清单",
+    "author": "叫我维ki (@callmeWickthty)",
+    "published": "Thu Dec 24 09:30:01 +0000 2026",
+    "one_line": "整理 AI 小游戏开发开源工具、灵感网站与抖音小站上架避坑要点",
+    "summary": "该推文围绕 2026 年末布局抖音小站小游戏的红利，汇总了一批 AI 辅助游戏开发的开源项目与灵感来源。工具方面包括全栈游戏工作室 OpenGame（可接入 Claude Code/Codex，覆盖写代码、美术、音乐、自动试玩与发布）、可视化工作台 OhMyGame（一句话生成策划、原画、3D 与代码并自测修 Bug）、Three.js 解压捏捏乐开源项目，以及防微信小游戏白屏的文档知识库 Skill（内置 1217 篇官方文档）和覆盖 12 款引擎的通用游戏开发 Skill。灵感来源推荐 itch.io Game Jam、Poki、CrazyGames。避坑提示：无版号不做内购、只挂激励广告，避免换皮搬运被判同质化，提审前需真机预览零报错。",
+    "key_points": [
+      "OpenGame 可接入 Claude Code/Codex，实现从想法到上线的全流程，内置 100+ 游戏模板并打通微信/抖音/TikTok 发布",
+      "OhMyGame 提供可视化工作台，一句话描述即可生成策划、原画、3D、代码并自动试玩修 Bug",
+      "wx-minigame-helper 内置 1217 篇官方文档，用于解决 AI 写微信小游戏白屏问题",
+      "awesome-gamedev-agent-skills 覆盖 Phaser、Three.js 等 12 款引擎的通用游戏开发 Skill",
+      "灵感来源：itch.io Game Jam、Poki（月活过亿）、CrazyGames 排行榜",
+      "上架避坑：无版号只挂激励广告，避免换皮搬运，提审前真机预览零报错"
+    ],
+    "body": "太牛了！太牛了！💥\n抖音小站这波红利，\n工具我全给你扒齐了！\n\n引用这篇攻略说得很清楚：\n2026 年末布局抖音小站\n就是攥住 2027 年的船票！\n\n但光看攻略没用\n得有家伙事儿啊兄弟们！👇\n\n🎮 开源工具篇\n\n1️⃣ OpenGame\n全栈游戏工作室开源了！\n装进 Claude Code / Codex\n一个想法做到上线：\n写代码、做美术、配音乐、自动试玩\n内置 100+ 爆火游戏一键复刻\n打通微信/抖音/TikTok 发布\nhttps://github.com/nexu-io/opengame\n\n2️⃣ OhMyGame\n一句话描述游戏\nAI 自己做策划、画原画、生成 3D\n写代码、自己试玩、自己修 Bug\n全在一个可视化工作台里\nhttps://github.com/WhiteTowerAI/ohmygame\n\n3️⃣ 脆皮捏捏乐三件套\n最近爆火的解压小游戏\nGitHub 上有现成开源项目\nThree.js 3D 版，29 款捏捏模型\n外壳碎裂、爆浆流动全都有\nhttps://github.com/yangtianxu920-arch/online-squishy-model\nhttps://github.com/liuhaobin350-afk/crispy-squishy-pro\n\n4️⃣ 防白屏 Skill\nAI 写微信小游戏十个九个白屏？\n先装这个知识库 Skill\n内置 1217 篇官方文档\nhttps://github.com/VaJoy/wx-minigame-helper\n通用游戏开发 Skill 也备上\n覆盖 Phaser / Three.js 等 12 款引擎\nhttps://github.com/gamedev-skills/awesome-gamedev-agent-skills\n\n💡 灵感网站篇\n\n没想法？去这三个地方抄作业👇\nhttp://itch.io Game Jam：全球独立开发者\n几十万款小游戏，玩法全是现成的\nhttps://itch.io/jams\nPoki：月活过亿的网页游戏站\n排行榜上全是验证过的爆款玩法\nhttps://poki.com\nCrazyGames：看什么品类在起量\nhttps://www.crazygames.com\n\n⚠️ 避坑提醒\n没版号别碰内购，只挂激励广告！\n别直接换皮搬运，会被判同质化拒审！\n改关卡数值、改文案、换音效\n真机预览零报错再提审！\n\n攻略有了，工具有了，灵感有了\n就差你动手了！\n这波流量，你接不接？\n#抖音小站 #AI小游戏\n\n> 引用 @Re7_AI: 毫不夸张地说，2026 年末你如果布局了抖音小站\n\n大概率就攥住了 2027 年的下一张自由的船票\n\n不出半年，满大街的独立开发者和个人博主都会跟着月入过万的教程冲进来卷\n\n而现在刷到并看完这篇的你，早就吃满红利、坐上牌桌了 https://x.com/i/article/2135493700881100800",
+    "tags": [
+      "X",
+      "AI Agent",
+      "游戏开发",
+      "开源工具",
+      "微信小游戏",
+      "抖音小站",
+      "Claude Code"
+    ],
+    "relevance": 4,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://github.com/nexu-io/opengame",
+        "type": "repo",
+        "name": "nexu-io/opengame",
+        "context": "github.com/nexu-io/openga…",
+        "why": "全栈游戏工作室开源项目，可接入 Claude Code/Codex 完成从代码、美术、音乐到发布的全流程。",
+        "importance": 3,
+        "id": "R1"
+      },
+      {
+        "url": "https://github.com/WhiteTowerAI/ohmygame",
+        "type": "repo",
+        "name": "WhiteTowerAI/ohmygame",
+        "context": "github.com/WhiteTowerAI/o…",
+        "why": "一句话生成游戏的可视化 AI 工作台，自动完成策划、原画、3D、代码与自测修 Bug。",
+        "importance": 3,
+        "id": "R2"
+      },
+      {
+        "url": "https://github.com/VaJoy/wx-minigame-helper",
+        "type": "repo",
+        "name": "VaJoy/wx-minigame-helper",
+        "context": "github.com/VaJoy/wx-minig…",
+        "why": "内置 1217 篇官方文档的微信小游戏知识库 Skill，用于规避 AI 生成代码白屏问题。",
+        "importance": 3,
+        "id": "R5"
+      },
+      {
+        "url": "https://github.com/yangtianxu920-arch/online-squishy-model",
+        "type": "repo",
+        "name": "yangtianxu920-arch/online-squishy-model",
+        "context": "github.com/yangtianxu920-…",
+        "why": "Three.js 3D 解压捏捏乐开源项目，含 29 款模型与碎裂、爆浆效果，可直接参考复刻。",
+        "importance": 2,
+        "id": "R3"
+      },
+      {
+        "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "type": "repo",
+        "name": "gamedev-skills/awesome-gamedev-agent-skills",
+        "context": "github.com/gamedev-skills…",
+        "why": "覆盖 Phaser、Three.js 等 12 款引擎的通用游戏开发 Agent Skill 合集。",
+        "importance": 2,
+        "id": "R6"
+      },
+      {
+        "url": "https://itch.io/jams",
+        "type": "website",
+        "name": "itch.io Game Jam",
+        "context": "itch.io/jams",
+        "why": "全球独立开发者 Game Jam 作品库，可快速获取现成玩法灵感。",
+        "importance": 2,
+        "id": "R8"
+      },
+      {
+        "url": "https://poki.com",
+        "type": "website",
+        "name": "Poki",
+        "context": "poki.com",
+        "why": "月活过亿的网页游戏站，排行榜反映已验证的爆款玩法。",
+        "importance": 2,
+        "id": "R9"
+      },
+      {
+        "url": "https://github.com/liuhaobin350-afk/crispy-squishy-pro",
+        "type": "repo",
+        "name": "liuhaobin350-afk/crispy-squishy-pro",
+        "context": "github.com/liuhaobin350-a…",
+        "why": "脆皮捏捏乐类解压小游戏的另一开源实现，可作为同类玩法参考。",
+        "importance": 1,
+        "id": "R4"
+      },
+      {
+        "url": "https://www.crazygames.com",
+        "type": "website",
+        "name": "CrazyGames",
+        "context": "crazygames.com",
+        "why": "可观察哪些游戏品类正在起量的网页游戏平台。",
+        "importance": 1,
+        "id": "R10"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "Claude Code",
+        "type": "tool",
+        "why": "Anthropic 的编码 Agent 工具，文中作为 OpenGame 的运行载体被提及。"
+      },
+      {
+        "name": "Codex",
+        "type": "tool",
+        "why": "OpenAI 的编码 Agent，文中作为 OpenGame 的运行载体被提及。"
+      },
+      {
+        "name": "Three.js",
+        "type": "tool",
+        "why": "文中捏捏乐开源项目与游戏开发 Skill 所依赖的 3D 渲染库。"
+      },
+      {
+        "name": "Phaser",
+        "type": "tool",
+        "why": "文中通用游戏开发 Skill 覆盖的 2D 游戏引擎之一。"
+      }
+    ],
+    "meta": {
+      "likes": 1273,
+      "retweets": 157,
+      "views": 84900
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:58:04"
+  },
+  {
+    "id": "288e89d9a22a",
+    "url": "https://x.com/nxtxan/status/2136237544455209108",
+    "source": "x",
+    "title": "Grok 招募 2027 校园大使，并透露 Grok 4.8 模型进展",
+    "author": "Nathan (@nxtxan)",
+    "published": "Thu Dec 24 23:08:14 +0000 2026",
+    "one_line": "Grok 招募 2027 校园大使，并透露 Grok 4.8 采用 1.8T looped 模型",
+    "summary": "该帖介绍 Grok 面向在读大学生招募 2027 校园大使：申请截止时间为北京时间 1 月 6 日 16:00，旧金山 kickoff 定于 1 月 29 日至 31 日，项目于 2 月 1 日正式开始；+86、+852、+853 号码均可申请。入选者机票住宿全包，可获一年 X Ultra，并得到线下聚会与 hackathon 的经费、物资和周边支持，部分 hackathon 路费可报销；还可抢先试用新功能，加入私密 Slack，并每月与 SpaceXSI 团队进行 AMA。帖中引用马斯克消息称，Grok 4.8 选用 1.8T looped 模型，因其表现优于 1.7T unlooped；该模型已进入 RL 阶段，圣诞后发布至少 beta 版；3.6T looped 模型已开始训练，约 20 天完成。",
+    "key_points": [
+      "Grok 2027 校园大使申请截止北京时间 1 月 6 日 16:00，仅限在读大学生，+86、+852、+853 号码可申请",
+      "入选者机票住宿全包，可获一年 X Ultra，并得到线下活动与 hackathon 的经费、物资和周边支持",
+      "旧金山 kickoff 为 1 月 29 日至 31 日，项目 2 月 1 日正式开始",
+      "马斯克称 Grok 4.8 采用 1.8T looped 模型，因表现优于 1.7T unlooped；该模型已进入 RL 阶段，圣诞后发布至少 beta 版",
+      "3.6T looped 模型已开始训练，训练数据更多，约 20 天完成"
+    ],
+    "body": "🚨🚨 还在读大学的先停一下！Grok在招募2027的校园大使 🚨🚨 刚宣发的Grok 4.8也能用？？\n\n申请在这：https://anysphere.typeform.com/campus-spring27\n\n帮你们看过了，+86/852/853也可以申请。机票住宿！全包！\n免费去旧金山参加kickoff + 送一年X Ultra！我还是学生的我一定参加！\n\n这不是个名头，校园线下聚会和hackathon的经费、物资、周边他们出。官方名单里有一场hackathon，路费也能报销。新功能可以抢先用，还有私密Slack、每个月跟SpaceXSI团队AMA等等！\n\n门槛就一条 ⚠️现在还是在读大学生⚠️ 见图3、4\n\n北京时间1月6日下午4点截止。旧金山kickoff定在1月29到31日，项目 2 月 1 日正式开始。有兴趣的同学们记得申请了！！！\n\n> 引用 @elonmusk: We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.",
+    "tags": [
+      "X",
+      "Grok",
+      "xAI",
+      "校园大使",
+      "大模型",
+      "Grok 4.8",
+      "招募"
+    ],
+    "relevance": 3,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://anysphere.typeform.com/campus-spring27",
+        "type": "website",
+        "name": "Grok 2027 校园大使申请表",
+        "context": "anysphere.typeform.com/campus-spring27",
+        "why": "这是文中给出的官方申请入口，在读大学生可在此提交申请。",
+        "importance": 3,
+        "id": "R1"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "Grok 4.8",
+        "type": "model",
+        "why": "xAI 新模型，采用 1.8T looped 架构，已进入 RL 阶段，圣诞后发布至少 beta 版。"
+      },
+      {
+        "name": "3.6T looped 模型",
+        "type": "model",
+        "why": "xAI 正在训练的更大规模模型，训练数据更多，约 20 天完成。"
+      },
+      {
+        "name": "X Ultra",
+        "type": "tool",
+        "why": "校园大使可获赠一年订阅的 X 高级会员服务。"
+      }
+    ],
+    "meta": {
+      "likes": 202,
+      "retweets": 13,
+      "views": 40161
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:58:04"
+  },
+  {
+    "id": "3370dcbb9496",
+    "url": "https://x.com/xiping_ai/status/2135988343326269684",
+    "source": "x",
+    "title": "X 出海创作者 50 天涨粉万粉与 AI 会员订阅基建指南",
+    "author": "希平 (@xiping_ai)",
+    "published": "Thu Dec 24 06:38:00 +0000 2026",
+    "one_line": "作者分享 50 天涨粉万粉并开通 X 创作者收益的基建、账号与 AI 会员订阅经验。",
+    "summary": "作者以自身 50 天从零涨到万粉、开通 X 创作者收益的经历，给出出海创作者的完整基建清单：网络层建议 2 个 VPS 加 2 个 VPN 互为备份，涉及 Claude、支付等敏感场景使用静态住宅 IP 固定节点，并可用软路由让全屋设备直连；账号层准备美区与土区苹果 ID 及 Gmail，土区订阅 Gemini 20X 约 420 元/月，美区约 1300 元/月；支付层用招行万事达借记卡绑定谷歌钱包与 Apple Pay，或赴港办卡；AI 会员方面推荐日区 Gemini AI Pro（约 30 元/月，附赠谷歌云 VPS）、X Premium（含 Grok bot、Grok Build 与云端 Mac M4 Pro，建议走日区或美区而非土区）、codex Pro 100（100 美元/月），并建议暂不折腾 Claude。最后给出按粉丝量分段的涨粉攻略与开通创作者收益的教程链接。",
+    "key_points": [
+      "网络基建建议 2 个 VPS 加 2 个 VPN 互为备份，付费与免费 VPS 的差异主要在 IP 纯净度，可用静态住宅 IP 弥补。",
+      "在 X、YouTube、小红书等平台应固定单一节点，涉及 Claude、支付、转账时使用静态住宅 IP（如 cliproxy，约 5 美元/月）。",
+      "土区苹果 ID 订阅 Gemini 20X 约 420 元/月，美区约 1300 元/月；但 X Premium 的 Grok bot、Grok Build 与云端 Mac M4 Pro 在土区不可用，需走日区或美区。",
+      "日区 Gemini AI Pro 学生优惠约 30 元/月，可同时使用 antigravity 并免费获得一台谷歌云 VPS。",
+      "作者主力 AI 工具为 codex Pro 100（100 美元/月），并建议暂不折腾 Claude，理由是稳定性差、消耗精力。",
+      "涨粉攻略按 0-500、500-1500、1500-3000、3000-6500、6500-1w 粉丝分段给出，核心是坚持执行复盘。"
+    ],
+    "body": "2026年快结束了，如果你是刚来推特的小白，\n\n想像我这样 50 天摸到创作者收益门槛，成功领老马工资做低保的。\n\n别担心自己不行，要知道，我10月21日还在请教朋友怎么在手机上推特。。。\n\n第一步就要把基建做好，毕竟工欲善其事，必先利其器\n\n一、先把网络搞好\n建议2个 vps + 2个 vpn，最大程度避免自己断网，让你刷X、YouTube跟刷抖音一样快。\n\n1、vps：有钱就上dmit、搬瓦工，一个月20刀，没钱就用阿里云、谷歌云、亚马逊云AWS、甲骨文，基本能免费。\n\n付费跟免费的区别，对我来说只有IP纯净度，但免费的vps可以通过静态住宅IP弥补。\n\n阿里云（一个月4元）：https://x.com/xiping_ai/status/2133490257471664598\n\n谷歌云（开通Gemini会员能白嫖）：https://x.com/xiping_ai/status/2131304769964966392\n\n亚马逊云（能免费用一年，不用抢）：https://x.com/xiping_ai/status/2134571800420102453?a=ujPOkWWGLNiFj4eB-WI&s=20\n\n2、vpn：vps吹的天花乱坠，偶尔还是会宕机的，并且vpn节点多，基本都有10多个地区节点选。\n\nvpn的速度，跟手机、有线带宽、地区的运营商都有关系。用同一个vpn，移动很快，联通可能全部timeout。\n\n以及，vpn能月冲就月冲，有时候上个月用的爽，下个月就很卡了。\n\n萤火虫（45天17元，低至0.04一天，一个月700GB）：https://x.com/xiping_ai/status/2130668486154412053?a=thA4gG0tOZCeEo0CThw&s=20\n\nKityy（一个月2元，每个月128G，炸了我都说它牛逼）：https://x.com/xiping_ai/status/2131037704079175891?a=apWGgeXKtiRuVlNsQbI&s=20\n\n3、静态住宅IP\n\n在任何平台，比如小红书、抖音、X、YouTube，最好固定一个节点，千万不要随意切换节点，比如今天用香港1节点，明天又用新加坡2节点，后天又用美国1节点。\n\n一般上X、YouTube、ins，都可以裸奔上网。\n\n涉及到Claude、tk、转账、付款支付，或者你希望网络账号固定到一个IP，那么可以用静态住宅IP，推荐cliproxy，一个月5刀。\nhttps://x.com/xiping_ai/status/2109218128555397530?a=QZaA1fFxqM_qcFgc9j0&s=20\n\nIP 怎么查纯净度、归属地、运营商和风险记录：https://x.com/xiping_ai/status/2133374116568965225?a=miCg9cQsFd5KMjPOMes&s=20\n\n4、软路由\n\n直接在路由器搞VPN，往后WiFi一连，手机电脑直接上外网，所有的设备不需要再安装任何的vpn，省电省心。\nhttps://x.com/xiping_ai/status/2118485008625345016?a=_d6NbZVv2HJmOR5Q5zI&s=20\n\n二、账号\n\n在国外，苹果ID跟Gmail邮箱，地位类似国内的微信，不仅能支付，还可以作为凭证登录主流的网站。\n\n1、苹果ID：美区+土区，美区是主力，土区是为了搞AI会员优惠，同样是一个月Gemini 20X，美区1300元，土区420元。\n\n美区苹果ID：https://x.com/weiyux2021/status/2127609026326528313?s=20\n\n土区苹果ID：https://x.com/longhaiqwe123/status/2128325794418295148?a=ikF-Bv_CmvnLFHGE3VI&s=20\n\n2、谷歌Gmail：自己注册就行，反正可以改地区。\n\nGmail注册：https://x.com/Kouy_Emily/status/2133483620056682796?a=-nRkBFsC4Y5T4G1tEGo&s=20\n\nGmail改区：https://x.com/xiping_ai/status/2125591470531113134?a=uwPaO26a7bKq00fCNN4&s=20\n\n三、银行卡\n\n国内整招行万事达借记卡，能绑定到谷歌钱包、苹果pay去支付AI会员。\nhttps://x.com/xiping_ai/status/2129235201822015644?a=W_3Iqfebpm2sKi1uuCU&s=20\n\n有空就到香港整一下港卡，以深圳为跳板，住一晚，顶多2000元，后面两周的创作者收益起码有2000元，省心省力。\nhttps://x.com/xiping_ai/status/2132737857244807461?a=udgCX7j2psZEEgCB-Qo&s=20\n\n四、境外手机卡和esim\n\n可办可不办，如果你坚定出海，那么可以办香港手机卡或美卡。\nhttps://x.com/xiping_ai/status/2134168856188932450?a=PshUrH-OQ-TpubQEFF8&s=20\n\n五、AI会员\n\n1、Gemini\n\n会员：开个学生优惠的日区AI Pro，一个月30元，不仅能用反重力antigravity，同时免费搭一台谷歌云VPS\nhttps://x.com/xiping_ai/status/2125202084060614711?a=qREKwHD0uzaH7sRFlEc&s=20\n\n教程：https://x.com/Khazix0918/status/2131212874148393120\n\n2、Grok bot\n\n会员：建议开个 X Premium，同样拥有X蓝V、Grok bot、Grok Build，以及一台云端Mac M4 Pro，还是20GB。\n\n老老实实走日区或美区的订阅，别整土区，看似280元一年，但土区用不了Grok bot、Grok Build、云端Mac M4 Pro。\nhttps://x.com/xiping_ai/status/2134666504193081502?a=6AbNu4yTE9TlE9Pj3fI&s=20\n\n教程：https://x.com/0xlangeai/status/2111396742264742034?a=U9rh2a2KI5OHtWhyQFM&s=20\n\n3、codex\n\n会员：目前是我主力，我用Pro 100，一个月100刀。有银行卡就自己充值，没银行卡就找代充，我一直用woAI代充，售后很好，起码找客服回复很快。\nwoAI：http://ads.woai.vip\n\n教程：https://x.com/miles_mazy/status/2091339513134010554?a=0QVH-JgNnQJqJdEvuXM&s=20\n\n----\n至于Claude，个人建议暂时不碰，10月份我跟我朋友一起出海，我们才开始真正用AI，他一心捣鼓Claude，平均一周出一次问题，现在还在不断折腾Claude，X粉丝还在100以内，而我粉丝已到1w。\n\n要知道，我们来X是为了用AI赚钱，不是来折腾AI 工具的。\n\n六、50天通关秘籍（以涨粉为核心）\n\n0-500粉：https://x.com/xiping_ai/status/2121943860607680898?a=MEvcLoyT5cFhHufP57M&s=20\n\n500-1500粉：https://x.com/xiping_ai/status/2124499367310835809?a=KSW-eXMUOWaYiwTLz04&s=20\n\n1500-3000粉：https://x.com/xiping_ai/status/2125943774358684047?a=Ef1_irMPxcs6tb182oc&s=20\n\n3000-6500粉：https://x.com/xiping_ai/status/2130540193967149237?a=7N13MnY7p3MVoyG7H2k&s=20\n\n6500-1w粉：过两天会分享，核心就是坚持执行以上4篇的经验复盘，把秘籍变成平A的动作。\n\n七、开通X创作者收益（领老马工资）\n\nhttps://x.com/xiping_ai/status/2135218704732627106?a=PwG8H81gQ5JVCoTLjxQ&s=20\n\n最后，希望每个兄弟能领上老马的工资，这样你就有了面向社会独立赚钱的底气，再也不用面对老板在生气和窝囊之间，选择了生窝囊气。\n\n> 引用 @xiping_ai: 从11月2日到今天12月21日，历经50天涨到万粉\n\n过两天得写一篇从0到万粉的复盘攻略",
+    "tags": [
+      "X",
+      "X 创作者",
+      "出海基建",
+      "AI 会员订阅",
+      "网络代理",
+      "涨粉运营",
+      "支付方案"
+    ],
+    "relevance": 3,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://x.com/xiping_ai/status/2125202084060614711?a=qREKwHD0uzaH7sRFlEc&s=20",
+        "type": "article",
+        "name": "日区 Gemini AI Pro 学生优惠会员说明",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "介绍约 30 元/月的日区 Gemini AI Pro 订阅，含 antigravity 与免费谷歌云 VPS，是文中推荐的 AI 会员方案。",
+        "importance": 3,
+        "id": "R16"
+      },
+      {
+        "url": "https://x.com/xiping_ai/status/2134666504193081502?a=6AbNu4yTE9TlE9Pj3fI&s=20",
+        "type": "article",
+        "name": "X Premium 会员与 Grok bot 说明",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "说明 X Premium 包含 Grok bot、Grok Build 与云端 Mac M4 Pro，并解释为何不建议土区订阅。",
+        "importance": 3,
+        "id": "R18"
+      },
+      {
+        "url": "https://x.com/Khazix0918/status/2131212874148393120",
+        "type": "article",
+        "name": "Gemini AI Pro 订阅教程",
+        "context": "x.com/Khazix0918/sta…",
+        "why": "配合 R16 的实操教程，说明如何开通日区 Gemini 会员。",
+        "importance": 2,
+        "id": "R17"
+      },
+      {
+        "url": "https://x.com/0xlangeai/status/2111396742264742034?a=U9rh2a2KI5OHtWhyQFM&s=20",
+        "type": "article",
+        "name": "X Premium 订阅教程",
+        "context": "x.com/0xlangeai/stat…",
+        "why": "X Premium 开通的实操步骤，与 R18 配套。",
+        "importance": 2,
+        "id": "R19"
+      },
+      {
+        "url": "https://x.com/miles_mazy/status/2091339513134010554?a=0QVH-JgNnQJqJdEvuXM&s=20",
+        "type": "article",
+        "name": "codex 会员充值教程",
+        "context": "x.com/miles_mazy/sta…",
+        "why": "作者主力 AI 工具 codex Pro 100 的订阅与充值方法。",
+        "importance": 2,
+        "id": "R21"
+      },
+      {
+        "url": "https://x.com/xiping_ai/status/2109218128555397530?a=QZaA1fFxqM_qcFgc9j0&s=20",
+        "type": "article",
+        "name": "静态住宅 IP（cliproxy）说明",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "介绍约 5 美元/月的静态住宅 IP 方案，用于固定网络身份、应对 Claude 与支付场景。",
+        "importance": 2,
+        "id": "R6"
+      },
+      {
+        "url": "https://x.com/xiping_ai/status/2133374116568965225?a=miCg9cQsFd5KMjPOMes&s=20",
+        "type": "article",
+        "name": "IP 纯净度与风险查询方法",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "提供查询 IP 纯净度、归属地、运营商与风险记录的方法，是网络基建的实用补充。",
+        "importance": 2,
+        "id": "R7"
+      },
+      {
+        "url": "https://x.com/xiping_ai/status/2129235201822015644?a=W_3Iqfebpm2sKi1uuCU&s=20",
+        "type": "article",
+        "name": "招行万事达借记卡绑定支付说明",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "说明如何用国内招行万事达借记卡绑定谷歌钱包与 Apple Pay 支付 AI 会员。",
+        "importance": 2,
+        "id": "R13"
+      },
+      {
+        "url": "https://x.com/xiping_ai/status/2121943860607680898?a=MEvcLoyT5cFhHufP57M&s=20",
+        "type": "article",
+        "name": "0-500 粉涨粉攻略",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "涨粉秘籍第一段，适合新账号起步阶段参考。",
+        "importance": 2,
+        "id": "R22"
+      },
+      {
+        "url": "https://x.com/xiping_ai/status/2135218704732627106?a=PwG8H81gQ5JVCoTLjxQ&s=20",
+        "type": "article",
+        "name": "开通 X 创作者收益教程",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "说明如何开通 X 创作者收益，是全文的最终目标。",
+        "importance": 2,
+        "id": "R26"
+      },
+      {
+        "url": "https://x.com/xiping_ai/status/2118485008625345016?a=_d6NbZVv2HJmOR5Q5zI&s=20",
+        "type": "article",
+        "name": "软路由配置 VPN 教程",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "介绍在路由器层面配置 VPN，让全屋设备免装客户端直接出海。",
+        "importance": 1,
+        "id": "R8"
+      },
+      {
+        "url": "https://x.com/xiping_ai/status/2124499367310835809?a=KSW-eXMUOWaYiwTLz04&s=20",
+        "type": "article",
+        "name": "500-1500 粉涨粉攻略",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "涨粉秘籍第二段，覆盖早期增长阶段。",
+        "importance": 1,
+        "id": "R23"
+      },
+      {
+        "url": "https://x.com/xiping_ai/status/2125943774358684047?a=Ef1_irMPxcs6tb182oc&s=20",
+        "type": "article",
+        "name": "1500-3000 粉涨粉攻略",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "涨粉秘籍第三段，覆盖中期增长阶段。",
+        "importance": 1,
+        "id": "R24"
+      },
+      {
+        "url": "https://x.com/xiping_ai/status/2130540193967149237?a=7N13MnY7p3MVoyG7H2k&s=20",
+        "type": "article",
+        "name": "3000-6500 粉涨粉攻略",
+        "context": "x.com/xiping_ai/stat…",
+        "why": "涨粉秘籍第四段，覆盖中后期增长阶段。",
+        "importance": 1,
+        "id": "R25"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "Gemini AI Pro",
+        "type": "model",
+        "why": "谷歌 AI 会员，日区学生优惠约 30 元/月，含 antigravity 与免费谷歌云 VPS。"
+      },
+      {
+        "name": "Grok bot / Grok Build",
+        "type": "tool",
+        "why": "X Premium 附带的 AI 工具，土区订阅不可用。"
+      },
+      {
+        "name": "codex Pro 100",
+        "type": "tool",
+        "why": "作者主力 AI 工具，100 美元/月。"
+      },
+      {
+        "name": "Claude",
+        "type": "model",
+        "why": "作者建议暂不折腾的 AI 工具，理由是稳定性差。"
+      },
+      {
+        "name": "cliproxy",
+        "type": "tool",
+        "why": "静态住宅 IP 服务，约 5 美元/月。"
+      },
+      {
+        "name": "antigravity",
+        "type": "tool",
+        "why": "Gemini AI Pro 会员附带的工具。"
+      }
+    ],
+    "meta": {
+      "likes": 1058,
+      "retweets": 114,
+      "views": 66490
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:58:04"
+  },
+  {
+    "id": "bbf5b3ba13c9",
+    "url": "https://www.douyin.com/video/7722845417280715190",
+    "source": "douyin",
+    "title": "#z站 #anthropic #claude 刚打开Z站发现域名变成了这个，这是什么恩怨情仇😂",
+    "author": "*晓",
+    "published": "2026-12-24 20:24",
+    "one_line": "",
+    "summary": "",
+    "key_points": [],
+    "body": "## 视频简介\n\n#z站 #anthropic #claude 刚打开Z站发现域名变成了这个，这是什么恩怨情仇😂\n\n## 作者简介\n\n快乐零散玩家，想到啥更啥✨\n普通爱好者，自娱自乐✨\n生活观察员，主打一个随心所欲✨",
+    "tags": [
+      "抖音",
+      "z站",
+      "anthropic",
+      "claude"
+    ],
+    "relevance": 1,
+    "is_valid": false,
+    "invalid_reason": "内容为抖音短视频的标题与作者简介，正文缺失，仅有一句调侃性提问，无任何实质信息或可提取资源。",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "aweme_id": "7722845417280715190",
+      "likes": 4715,
+      "comments": 73,
+      "shares": 3754,
+      "collects": 773,
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oAMstAMJhCIQAFxf8DAAAfAWvDofLg4vfZw2Id~noop.jpeg?lk3s=138a59ce&x-expires=1799485200&x-signature=XwAfjZL%2B1v1yiw9SIP%2Fi4miZwmg%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&biz_tag=pcweb_cover&l=20261226175752A5261C993643C6905E53",
+      "signature": "快乐零散玩家，想到啥更啥✨\n普通爱好者，自娱自乐✨\n生活观察员，主打一个随心所欲✨"
+    },
+    "note": "*晓（图文）：#z站 #anthropic #claude",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:58:04"
+  }
+]
