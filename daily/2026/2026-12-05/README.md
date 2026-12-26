@@ -1,6 +1,6 @@
 # 每日信息整理 · 2026-12-05
 
-> 共 17 条链接：重点 11 条，低相关 3 条，失败/无效 3 条。生成于 2026-12-06 08:21。
+> 共 17 条链接：重点 12 条，低相关 2 条，失败/无效 3 条。生成于 2026-12-26 19:11。
 
 ## 重点资源
 
@@ -62,7 +62,17 @@ Anthropic科学家、扩散模型早期研究者Jascha Sohl-Dickstein在斯坦�
 
 `抖音` `可解释性` `AI可解释性` `神经网络` `SAE` `AI对齐`
 
-### 6. [APEC会议发言指向的未来专业方向：AI应用、具身智能与新能源](items/douyin-ef41a5aaf32f.md)
+### 6. [读文献的七个步骤：科研论文阅读方法](items/douyin-9e515b2015d3.md)
+
+`douyin` · [原文](https://www.douyin.com/video/7693501340970646459) · 张博士加油呀 · 2026-10-06 18:34 · ★★★★☆
+
+> 读论文七步法：先看摘要图表，再批判性精读并复现实验
+
+该视频由两位博士（硕导）分享科研论文阅读的七步方法：第一步先看摘要和图表，快速了解期刊、作者、问题类型与解决程度；第二步在摘要或引言转折段找到论文真正要解决的问题；第三步思考该问题的真实性、价值、已有研究及解决方法；第四步带着批判性阅读，比较作者方法与自己的想法并寻找局限；第五步精读时需复现仿真或实验；第六步按图索骥，从相关部分补充未掌握的技术、方法和概念；第七步反思假设、问题与方法的合理性，敢于怀疑。内容为通用科研阅读流程，无具体工具或案例。
+
+`抖音` `文献` `科研方法` `文献阅读` `论文写作` `研究生`
+
+### 7. [APEC会议发言指向的未来专业方向：AI应用、具身智能与新能源](items/douyin-ef41a5aaf32f.md)
 
 `douyin` · [原文](https://www.douyin.com/video/7711395744948212665) · 别催我 · 2026-11-23 23:53 · ★★★☆☆
 
@@ -72,7 +82,7 @@ Anthropic科学家、扩散模型早期研究者Jascha Sohl-Dickstein在斯坦�
 
 `抖音` `大学专业` `专业选择` `高考志愿` `高考` `AI应用`
 
-### 7. [Codex 配合 EasySlides 插件生成原生可编辑 PPT 的操作流程](items/douyin-4731215ef4f7.md)
+### 8. [Codex 配合 EasySlides 插件生成原生可编辑 PPT 的操作流程](items/douyin-4731215ef4f7.md)
 
 `douyin` · [原文](https://www.douyin.com/video/7709545134362348841) · 川柏同学 · 2026-11-19 00:12 · ★★★☆☆
 
@@ -82,7 +92,7 @@ Anthropic科学家、扩散模型早期研究者Jascha Sohl-Dickstein在斯坦�
 
 `抖音` `PPT` `ppt学习` `ai制作ppt` `EasySlides` `Codex`
 
-### 8. [cell_su7 skill：配合豆包或 Codex 实现位图自动转 PPT](items/douyin-9cdffa6cee72.md)
+### 9. [cell_su7 skill：配合豆包或 Codex 实现位图自动转 PPT](items/douyin-9cdffa6cee72.md)
 
 `douyin` · [原文](https://www.douyin.com/video/7711747148929174650) · 雨纪 · 2026-11-24 22:37 · ★★★☆☆
 
@@ -92,7 +102,7 @@ Anthropic科学家、扩散模型早期研究者Jascha Sohl-Dickstein在斯坦�
 
 `抖音` `科研绘图` `cell_su7` `位图转PPT` `AI Agent` `Codex`
 
-### 9. [用 Codex 配合 cell_su7 skill 将位图转成纯净矢量图](items/douyin-6fe6e176d131.md)
+### 10. [用 Codex 配合 cell_su7 skill 将位图转成纯净矢量图](items/douyin-6fe6e176d131.md)
 
 `douyin` · [原文](https://www.douyin.com/video/7701678133413482470) · 雨纪 · 2026-10-28 19:24 · ★★★☆☆
 
@@ -102,7 +112,7 @@ Anthropic科学家、扩散模型早期研究者Jascha Sohl-Dickstein在斯坦�
 
 `抖音` `Codex` `科研绘图` `codex` `诺贝尔奖` `研究生`
 
-### 10. [用AI辅助科研论文与学术写作的流程拆解](items/douyin-ed601341df11.md)
+### 11. [用AI辅助科研论文与学术写作的流程拆解](items/douyin-ed601341df11.md)
 
 `douyin` · [原文](https://www.douyin.com/video/7700112686085134755) · 周博士和他的教育科研小团队 · 2026-10-24 14:09 · ★★★☆☆
 
@@ -112,7 +122,7 @@ Anthropic科学家、扩散模型早期研究者Jascha Sohl-Dickstein在斯坦�
 
 `抖音` `学术写作` `科研论文` `普通人如何用ai` `AI辅助科研` `文献综述`
 
-### 11. [AI降本增效下测试团队的三重困境：大bug时代会来吗](items/douyin-06083fba9026.md)
+### 12. [AI降本增效下测试团队的三重困境：大bug时代会来吗](items/douyin-06083fba9026.md)
 
 `douyin` · [原文](https://www.douyin.com/video/7708258342654144730) · 小测晓测 · 2026-11-15 12:59 · ★★☆☆☆
 
@@ -126,12 +136,11 @@ Anthropic科学家、扩散模型早期研究者Jascha Sohl-Dickstein在斯坦�
 
 - [如何辨别“大厂幼年体”与“伪幼年体”公司](items/douyin-22d55f4fe479.md) · `douyin` — 用三张榜单交叉验证，识别真正在成长中的初创公司
 - [比赛PPT排版技巧视频简介（与AI主题无关）](items/douyin-df1640ee607f.md) · `douyin` — 比赛 PPT：标题框、文案拆分、地图、书法总结句和装饰线的做法。
-- [读文献的七个步骤：科研论文阅读方法](items/douyin-9e515b2015d3.md) · `douyin` — 科研读论文七步法：从摘要图表到批判性复现与质疑
 
 ## 未成功处理
 
 | 链接 | 来源 | 原因 |
 | --- | --- | --- |
 | [PPT设计Skill短视频（无实质内容）](https://www.douyin.com/video/7693612607256976817) | douyin | 正文仅有视频简介与作者引流信息，无任何实质技术内容或可提取信息 |
-| [ai_scientific_agent Agent时代，我们都是碳基NPC  #ai_scienti](https://www.douyin.com/video/7707716964365438248) | douyin | 正文仅为抖音视频简介与作者简介，无任何实质内容，无法提取有效信息 |
-| [科研绘图视频（无实质内容）](https://www.douyin.com/video/7708717661517139242) | douyin | 正文仅为视频简介和引流话术，无实质技术内容，且无可用候选资源 |
+| [抖音短视频：ai_scientific_agent 相关话题](https://www.douyin.com/video/7707716964365438248) | douyin | 内容仅为抖音视频简介与话题标签，无正文信息，无法提取有效事实或资源 |
+| [科研绘图短视频（无实质内容）](https://www.douyin.com/video/7708717661517139242) | douyin | 正文只有视频标题、话题标签和作者引流简介，没有实际内容，也没有可提取的科研绘图方法、工具或资源信息。 |
