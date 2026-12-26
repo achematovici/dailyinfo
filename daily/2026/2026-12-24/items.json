@@ -1,5 +1,57 @@
 [
   {
+    "id": "dba27aaf73a0",
+    "url": "https://www.douyin.com/video/7722090525922315556",
+    "source": "douyin",
+    "title": "与8位顶尖科研人员交流后的三点AI科研建议",
+    "author": "AI余师傅",
+    "published": "2026-12-22 19:35",
+    "one_line": "AI时代科研建议：建RAG知识库、多任务管理、穷举法。",
+    "summary": "作者称与8位顶尖科研人员交流后，总结出AI时代科研的三点建议：一是建立RAG知识库，提高信息检索效率与可信度，节省时间成本；二是具备多任务管理能力，利用AI进行算法迁移，提高成果产出；三是采用穷举法，借助AI快速尝试多种方法，提高创新效率。视频按引言、知识库、多任务管理、穷举法四个章节展开，面向读博与研究生群体，讨论如何借助AI提升论文与科研成果的质量和产出。",
+    "key_points": [
+      "建立RAG知识库，提升检索效率与可信度，降低时间成本",
+      "培养多任务管理能力，用AI做算法迁移以提升成果产出",
+      "采用穷举法，用AI快速尝试多种方法提高创新效率",
+      "内容面向读博、研究生群体，聚焦AI辅助科研与论文产出"
+    ],
+    "body": "## 视频简介\n\n我与8位top朋友交流后，决定抛弃碳基思维 #读博  #研究生  #ai  #研究生论文  #博士\n\n## 作者简介\n\n社科多方向尝试AI应用，欢迎交流👏\n国际关系专业👨‍🎓 时序预测方向🤖\n合作或交流都请联系AI4SS_2025，欢迎交流～\n\n## 章节要点\n\n与顶尖科研人员交流后，作者总结出三点建议：建立RAG知识库提高效率和可信度；具备多任务管理能力，利用AI进行算法迁移；采用穷举法，利用AI快速尝试多种方法。这些建议有助于在AI时代提高科研成果的质量和产出。\n\n- 00:01 **引言**\n- 00:48 **知识库**：建立RAG知识库，提高效率和可信度，节省时间成本。\n- 02:01 **多任务管理能力**：具备多任务管理能力，利用AI进行算法迁移，提高成果产出。\n- 02:43 **穷举法**：采用穷举法，利用AI快速尝试多种方法，提高创新效率。",
+    "tags": [
+      "抖音",
+      "AI科研",
+      "RAG知识库",
+      "研究生升学",
+      "科研方法",
+      "论文写作"
+    ],
+    "relevance": 4,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [
+      {
+        "name": "RAG（检索增强生成）知识库",
+        "type": "tool",
+        "why": "文中建议自建RAG知识库以提升科研信息检索效率与可信度，是核心方法之一"
+      }
+    ],
+    "meta": {
+      "description": "与顶尖科研人员交流后，作者总结出三点建议：建立RAG知识库提高效率和可信度；具备多任务管理能力，利用AI进行算法迁移；采用穷举法，利用AI快速尝试多种方法。这些建议有助于在AI时代提高科研成果的质量和产出。",
+      "aweme_id": "7722090525922315556",
+      "duration_sec": 206,
+      "likes": 5529,
+      "comments": 178,
+      "shares": 1035,
+      "collects": 3936,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/3ce9ed445ad787a39e95f0373179ea46~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113635600&x-signature=kUzUMNBf7aNboKXtdzga8OOIl54%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122617571703CFFB796C5E3051A9EB",
+      "signature": "社科多方向尝试AI应用，欢迎交流👏\n国际关系专业👨‍🎓 时序预测方向🤖\n合作或交流都请联系AI4SS_2025，欢迎交流～"
+    },
+    "note": "AI余师傅：我与8位top朋友交流后，决定抛弃碳基思维",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T18:13:42"
+  },
+  {
     "id": "2ffc8e407bab",
     "url": "https://www.douyin.com/video/7722527994750125050",
     "source": "douyin",
@@ -138,52 +190,6 @@
       "cover": "https://finder.video.qq.com/251/20304/stodownload?encfilekey=KGDRibp2wkicL5Qyt6vsq26IBSm6FcGqgqqnlYt9tt0MlWyaeGHGFgrSHE4ylicsyM3n9eFfbtjLwKHeV9koibibSHQ&token=o3K9JoTic9IjT1X1e9lfgRu7xCOeops90lxR0GPIFNhibjhltlYibnEpg0uuVav5EoEFt4zR7eOjwrqpnyW3ttEMdRjGJknfq3Wsz58pgKCoHqPWUianAh7mzxhvoOtxB81KIfa5SshhJ0zwWh1vz9ZeIZ0PY51mpVLwWGBfme4flHd6Gdy6ViawtMtF3Ht17p1y3Iic4kjD8s55h0EqcIY0Qq8ibfJHJ0rLk6R&hy=SZ&idx=1&m=&scene=2&uzid=1&wxampicformat=503&picformat=200"
     },
     "note": "",
-    "status": "ok",
-    "error": "",
-    "analyzer": "llm",
-    "processed_at": "2026-12-26T18:01:07"
-  },
-  {
-    "id": "dba27aaf73a0",
-    "url": "https://www.douyin.com/video/7722090525922315556",
-    "source": "douyin",
-    "title": "与8位顶尖科研人员交流后的AI科研三点建议",
-    "author": "AI余师傅",
-    "published": "2026-12-22 19:35",
-    "one_line": "建立RAG知识库、多任务管理、穷举法，是AI时代科研提效的三条路径。",
-    "summary": "该视频由AI余师傅发布，作者称与8位顶尖科研人员交流后，总结出AI时代科研的三点建议：一是建立RAG知识库，提升信息检索效率与结果可信度，节省时间成本；二是培养多任务管理能力，借助AI进行算法迁移，提高成果产出；三是采用穷举法，利用AI快速尝试多种方法，提高创新效率。内容偏经验分享，未涉及具体工具、模型或实现细节。",
-    "key_points": [
-      "建立RAG知识库可提高检索效率与可信度，降低时间成本",
-      "借助AI进行算法迁移，需要具备多任务管理能力",
-      "用穷举法让AI快速尝试多种方法，提升创新效率",
-      "内容为经验性建议，未给出具体工具或技术实现"
-    ],
-    "body": "## 视频简介\n\n我与8位top朋友交流后，决定抛弃碳基思维 #读博  #研究生  #ai  #研究生论文  #博士\n\n## 作者简介\n\n社科多方向尝试AI应用，欢迎交流👏\n国际关系专业👨‍🎓 时序预测方向🤖\n合作或交流都请联系AI4SS_2025，欢迎交流～\n\n## 章节要点\n\n与顶尖科研人员交流后，作者总结出三点建议：建立RAG知识库提高效率和可信度；具备多任务管理能力，利用AI进行算法迁移；采用穷举法，利用AI快速尝试多种方法。这些建议有助于在AI时代提高科研成果的质量和产出。\n\n- 00:01 **引言**\n- 00:48 **知识库**：建立RAG知识库，提高效率和可信度，节省时间成本。\n- 02:01 **多任务管理能力**：具备多任务管理能力，利用AI进行算法迁移，提高成果产出。\n- 02:43 **穷举法**：采用穷举法，利用AI快速尝试多种方法，提高创新效率。",
-    "tags": [
-      "抖音",
-      "AI科研",
-      "RAG",
-      "科研效率",
-      "AI应用",
-      "经验分享"
-    ],
-    "relevance": 2,
-    "is_valid": true,
-    "invalid_reason": "",
-    "resources": [],
-    "mentioned": [],
-    "meta": {
-      "description": "与顶尖科研人员交流后，作者总结出三点建议：建立RAG知识库提高效率和可信度；具备多任务管理能力，利用AI进行算法迁移；采用穷举法，利用AI快速尝试多种方法。这些建议有助于在AI时代提高科研成果的质量和产出。",
-      "aweme_id": "7722090525922315556",
-      "duration_sec": 206,
-      "likes": 5529,
-      "comments": 178,
-      "shares": 1035,
-      "collects": 3936,
-      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/3ce9ed445ad787a39e95f0373179ea46~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113635600&x-signature=kUzUMNBf7aNboKXtdzga8OOIl54%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122617571703CFFB796C5E3051A9EB",
-      "signature": "社科多方向尝试AI应用，欢迎交流👏\n国际关系专业👨‍🎓 时序预测方向🤖\n合作或交流都请联系AI4SS_2025，欢迎交流～"
-    },
-    "note": "AI余师傅：我与8位top朋友交流后，决定抛弃碳基思维",
     "status": "ok",
     "error": "",
     "analyzer": "llm",
