@@ -4,6 +4,7 @@
 
 | 日期 | 条目 | 重点内容 |
 | --- | --- | --- |
+| [2026-12-19](daily/2026/2026-12-19/README.md) | 8 | AI Agent 自助注册美国手机号：AgentPhone-AI/skills ；Antigravity 默认开启 5 个科研插件，空对话占用 11,094 to；Elad Gil 长文《2027 年 AI 的 10 倍加速》及用 AI 自我体 |
 | [2026-12-18](daily/2026/2026-12-18/README.md) | 6 | JEPA 的解决路径与多模态时代猜想；PINN、神经算子与大模型科研协作专题课程介绍；从单图去雾看何恺明的Research Taste：暗通道先验 |
 | [2026-12-16](daily/2026/2026-12-16/README.md) | 5 | 大三保研全年时间线梳理 |
 | [2026-12-15](daily/2026/2026-12-15/README.md) | 3 | Gemini 与 Codex 双 AI 协作科研工作流；用Gemini与Codex联合写论文的实践分享 |

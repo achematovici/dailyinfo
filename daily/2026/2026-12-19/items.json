@@ -1,0 +1,399 @@
+[
+  {
+    "id": "c5f7a3153c8d",
+    "url": "https://x.com/MarkBaii/status/2134136315713294716",
+    "source": "x",
+    "title": "AI Agent 自助注册美国手机号：AgentPhone-AI/skills 实测与费用",
+    "author": "MarkBai｜鲸鱼娘的人类运营 (@MarkBaii)",
+    "published": "Sat Dec 19 03:58:42 +0000 2026",
+    "one_line": "AI 读官方 Skill 自行调 API 注册美国号码，首月靠 $5 赠送额度",
+    "summary": "作者实测让 AI Agent 通过开源 Skill（AgentPhone-AI/skills）自行调用 AgentPhone API，用邮箱注册并完成验证，几分钟内开通一个 +1 814 开头的美国号码，全程只需人工转发 6 位邮箱验证码，无需绑卡或充值。费用方面：新号赠送 $5，号码 $3/月，短信 2 美分/段，首月扣完剩 $2，不充值则 30 天后续费日号码被回收。文中给出可直接复制的提示词，要求 AI 读 SKILL.md、调 sign-up 与 verify 接口、不绑卡不续费、api_key 只存本地 .env。作者还列出多个限制：免费账号收到的一次性验证码会被替换为占位符，需真实付过一次款才能收各平台验证码；出站短信需 10DLC 注册（个人一次性 $25）；出站通话需先绑付款方式；iMessage 与 WhatsApp 不含在 $3 号码内。",
+    "key_points": [
+      "AI Agent 通过开源 Skill 自行调用 sign-up/verify 接口完成注册，人工仅需转发邮箱 6 位验证码",
+      "新号赠送 $5，号码 $3/月、短信 2 美分/段，不充值则 30 天后续费日号码被回收",
+      "免费账号收到的一次性验证码会被替换为占位符，需真实付过一次款才能接收各平台验证码",
+      "出站短信需 10DLC 注册（个人一次性 $25），出站通话需先绑定付款方式",
+      "iMessage 需 $150–250/月，WhatsApp 由 Meta 另行计费，均不含在 $3 号码内",
+      "提示词要求 api_key 只存本地 .env（权限 600），不打印到聊天中"
+    ],
+    "body": "卧槽，我的 Muse 真有美国手机号了🤯\n\n不是接码平台，也不是我手动注册的。\n我把一段提示词丢给它，它自己读官方 Skill、自己调 API 注册，我全程只做了一件事：把邮箱里的 6 位验证码转发给它。\n\n几分钟后，一个 +1 814 开头的美国号码到手，没绑卡、没充值📱\n\n这是我实测完的完整版和教程👇\n\n1️⃣ 它是怎么开的\n官方开源 Skill：AgentPhone-AI/skills\n流程就两步：AI 先用你的邮箱调 sign-up 接口，邮箱收到 6 位验证码；你把码给它，它调 verify，账号、号码、agent、api_key 一次全部开通。\nhttp://github.com/AgentPhone-AI/skills\n\n2️⃣ 费用账，算清楚\n新号送 $5，号码 $3/月，短信 2 美分/段。\n首月扣完还剩 $2——不够付第二个月，不充值的话，30 天后续费日号码会被回收。想长期留号，记得提前充。\n\n3️⃣ 提示词，整段复制给你的 AI\n「去 GitHub 找到 AgentPhone-AI/skills，先读 SKILL.md，按官方流程帮我开通一个免费的美加号码。\n1. 用我的邮箱向 http://api.agentphone.ai/v0/agent/sign-up 发起注册，agent_name 填。\n2. 不要绑卡、不要充值、不要开自动续费，只用送的 $5 额度。\n3. 收到 verification_id 后停下，等我把邮箱里的 6 位验证码发你，再调 /v0/agent/verify 完成开通。验证码 10 分钟过期。\n4. 开通后把 phone_number 告诉我。api_key 只显示一次，存进安全凭据或本地.env（权限 600），不要打印到聊天里。\n5. 最后确认：号码状态、出站短信状态、续费日、剩余额度、不充值能用多久。」\n\n4️⃣ 我踩到的几个坑\n⚠️ 免费账号收到的一次性验证码会被替换成占位符，想拿它收各平台验证码，得先真实付过一次款，$5 赠送额度不算。\n⚠️ 出站短信要做 10DLC 注册，个人一次性 $25；入站短信倒是开通就能收。\n⚠️ 出站打电话要先绑付款方式，只靠赠送额度打不出去。\n⚠️ iMessage 和 WhatsApp 不是 $3 号码自带的，iMessage 线要 $150–250/月，WhatsApp 由 Meta 另行计费。\n\n你敢给你的 AI 一个真号码吗？",
+    "tags": [
+      "X",
+      "AI Agent",
+      "开源工具",
+      "API 自动化",
+      "手机号/短信",
+      "AgentPhone"
+    ],
+    "relevance": 4,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://github.com/AgentPhone-AI/skills",
+        "type": "repo",
+        "name": "AgentPhone-AI/skills",
+        "context": "github.com/AgentPhone-AI/…",
+        "why": "官方开源 Skill，包含 SKILL.md 与注册/验证流程，是让 Agent 自助开通号码的核心资源。",
+        "importance": 3,
+        "id": "R1"
+      },
+      {
+        "url": "http://api.agentphone.ai/v0/agent/sign-up",
+        "type": "website",
+        "name": "api.agentphone.ai",
+        "context": "api.agentphone.ai/v0/agent/sign-…",
+        "why": "AgentPhone 的 sign-up/verify 接口入口，Agent 注册号码时直接调用的 API。",
+        "importance": 2,
+        "id": "R2"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "AgentPhone",
+        "type": "tool",
+        "why": "提供美加号码与短信能力的服务，号码 $3/月、短信 2 美分/段，新号赠 $5。"
+      },
+      {
+        "name": "10DLC 注册",
+        "type": "docs",
+        "why": "美国出站短信合规注册，个人一次性 $25，是发短信前的必要步骤。"
+      }
+    ],
+    "meta": {
+      "likes": 4192,
+      "retweets": 368,
+      "views": 702921
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:02"
+  },
+  {
+    "id": "25a411b1b0b9",
+    "url": "https://weixin.qq.com/sph/AkB5PQWE2z",
+    "source": "sph",
+    "title": "Antigravity 默认开启 5 个科研插件，空对话占用 11,094 token",
+    "author": "星觉科技",
+    "published": "2026-12-18 17:29",
+    "one_line": "Antigravity 默认开启 5 个科研插件，空对话占用 11,094 token，关闭后降至 918 token。",
+    "summary": "有用户发现，Antigravity 安装后即使未进行任何操作，后台也默认开启化学、基因组、结构生物学、科学文献、科学概览 5 个科研插件。这些插件的工具定义会在每轮对话中写入系统提示词，导致空对话的基础 token 占用达到 11,094；关闭后降至 918，节省九成以上。此外，关闭插件后存在 token 计数条不刷新的小 bug，需要重启客户端才能恢复正常。文中还指出，每多开启一个插件，其工具定义都会稀释模型选择工具的准确率，建议定期清理不用的插件。",
+    "key_points": [
+      "Antigravity 默认开启 5 个科研插件：化学、基因组、结构生物学、科学文献、科学概览。",
+      "空对话基础 token 占用为 11,094，关闭插件后降至 918，节省九成以上。",
+      "插件工具定义会在每轮对话中注入系统提示词，持续消耗上下文。",
+      "关闭插件后 token 计数条不刷新，需重启客户端才能恢复显示。",
+      "每多开一个插件，其工具定义都会稀释模型选择工具的准确率。"
+    ],
+    "body": "## 视频简介\n\n有人发现 Antigravity 装完什么都没干，后台默认开着化学、基因组、结构生物学、科学文献、科学概览 5 个科研插件，每轮对话都塞进系统提示词，空对话基础占用 11,094 token，关掉后降到 918 token，一口气省下九成多；而且关完还有个小 bug，token 计数条不刷新，得重启客户端才正常。每多开一个插件，它的工具定义都会稀释模型选工具的准确率。你多久清一次不用的插件？",
+    "tags": [
+      "微信视频号",
+      "Antigravity",
+      "插件管理",
+      "token 消耗",
+      "上下文优化",
+      "AI Agent"
+    ],
+    "relevance": 4,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [
+      {
+        "name": "Antigravity",
+        "type": "tool",
+        "why": "文中讨论的客户端工具，默认预装多个科研插件并影响 token 占用与工具选择准确率。"
+      }
+    ],
+    "meta": {
+      "likes": "23",
+      "collects": "185",
+      "shares": "396",
+      "comments": "8",
+      "cover": "https://finder.video.qq.com/251/20304/stodownload?encfilekey=KGDRibp2wkicJVpQ6ib0libG5hxtLaiaicVWWBhGmeVA9rMKYFFaNibaPC0MY71gcvqyjibEc93lDAoiaYtC3iaSsUBHpJrA&token=Cvvj5Ix3eezy5qZNI6uMRB9bIRWgm5ZBcicEHeW7PNCTDEaGSgBia6dmicibyLBf6B1G8j5HyeVRLWnSyqm9BxwVcp6ibIEDlhicqoPV41nAUFP22icqv7czbfdbtkiaXUl3vyxTPubWqMo8ibtCUfqvML5dPqdYxYIWrcpqibHoibZIVBoLNKwA8dQJCY4fyPauUIgiazkjCnVlicZibCt38Ac5jpreuNF2CYqcfYficAd4Qr3xGdZeLk&hy=SH&idx=1&m=&scene=2&uzid=1&wxampicformat=503&picformat=200"
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:02"
+  },
+  {
+    "id": "3304a897e087",
+    "url": "https://x.com/xiangxiang103/status/2133949826035544375",
+    "source": "x",
+    "title": "Elad Gil 长文《2027 年 AI 的 10 倍加速》及用 AI 自我体检的提示词",
+    "author": "雨哥向前冲 (@xiangxiang103)",
+    "published": "Fri Dec 18 15:37:40 +0000 2026",
+    "one_line": "硅谷投资人 Elad Gil 预测 2027 年 AI 将带来 10 倍加速，并附一套用 AI 做自我体检的提示词。",
+    "summary": "硅谷投资人 Elad Gil 发布英文长文《AI 10X acceleration in 2027》，不到一天获得近 200 万浏览和 1.1 万收藏。作者提炼出三个核心判断：未来两年 AI 会把人群分成两类，99% 的人仍停留在 1 到 2 年前的线性使用方式，只有 1% 的人把 AI 从聊天助手升级为可执行任务的团队，并进入指数增长；两到五年内，线性个体和公司难以与指数级玩家竞争；AI 时代应更快放弃长期没有起色的方向。原文涉及制药、芯片、安全和风投判断，作者建议把长文与一段提示词一起交给 GPT 或 Claude，按三个标准做一次“残酷体检”：判断自己卡在哪一层、哪件事应立刻止损、2027 年最该押注的方向及未来 30 天的分工。",
+    "key_points": [
+      "Elad Gil 长文《AI 10X acceleration in 2027》发布不到一天获得近 200 万浏览、1.1 万收藏。",
+      "核心判断一：99% 的人仍以线性方式使用 AI，只有 1% 的人把 AI 升级为可执行任务的团队，并进入指数增长。",
+      "核心判断二：两到五年内，线性个体和公司难以与指数级玩家竞争。",
+      "核心判断三：AI 时代应更快放弃（Give up faster），长期没有起色的方向大概率是低效的线性工作。",
+      "作者提供三段式提示词，让 AI 结合聊天记录评估用户所处层级、应止损事项和 2027 年押注方向。"
+    ],
+    "body": "每天都在用 GPT、Claude 的人，看完这篇可能会被泼一盆冷水。\n\n硅谷投资人 Elad Gil 今天发了篇英文长文 AI 10X acceleration in 2027，不到一天已经冲到近 200 万浏览、1.1 万收藏。\n\n全篇很长，最扎心的判断就三件事：\n\n未来两年，AI 会把人劈成两个平行时空。99% 的人天天问问 ChatGPT、Claude 就以为自己在前沿，其实还活在 1 到 2 年前的线性世界里；只有 1% 的人已经把 AI 从聊天实习生升级成干活团队，跑在指数曲线上。\n\n两到五年内，线性个体和公司根本打不过指数级玩家。而且 AI 时代别死磕，一件事干很久还不见起色，说明方向错了，要学会更快放弃。\n\n原文是全英文，还夹了大量制药、芯片、安全和风投判断，自己硬啃太费劲，也容易看晕。\n\n如果你已经和 GPT 或 Claude 聊了几个月，根本不用逐字看，直接把这篇长文和下面这段话一起丢给它👇\n\n请读完这篇长文，跳过制药、芯片和宏观风投部分，只用 Elad Gil 说的三个标准，结合你过去几个月对我的了解和聊天记录，对我做一次残酷体检：\n\n1. 按 99% 线性用户 vs 1% 指数玩家的标准，我现在的用法和工作方式到底卡在哪一层，是不是还在拿最新模型干两年前的活？\n2. 对照他说的 Give up faster，我最近反复纠结或死磕的事里，哪一件大概率是低效线性苦活，应该立刻止损？\n3. 如果 2027 年只押注一个能吃上 AI 杠杆的方向，结合我的技能和资源，我最该切入哪件事？未来 30 天里，哪些动作直接交给 AI 批量跑，哪一步必须我亲自干？\n\n别安慰我，别恭维我，也别给我列一堆正确但没用的清单。直接指出我自己意识不到的残酷事实，每条判断给出聊天里的具体依据，最后只挑一个最值得押注的方向。\n\n尤其是第二个问题，问完大概率会沉默几秒。先收藏，晚上拿自己聊得最久的那个 AI 测一遍。\n\n> 引用 @eladgil: So much is happening in AI. Some random musings, many probably wrong https://x.com/i/article/2133660391771426816",
+    "tags": [
+      "X",
+      "AI 趋势",
+      "LLM 应用",
+      "AI Agent",
+      "提示词工程",
+      "生产力"
+    ],
+    "relevance": 4,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [
+      {
+        "url": "https://x.com/i/article/2133660391771426816",
+        "type": "article",
+        "name": "Elad Gil：AI 10X acceleration in 2027",
+        "context": "",
+        "why": "文章核心引用的原始长文，包含 Elad Gil 对 2027 年 AI 加速的判断，是全文论点的来源。",
+        "importance": 3,
+        "id": "R1"
+      }
+    ],
+    "mentioned": [
+      {
+        "name": "GPT",
+        "type": "model",
+        "why": "作者建议用来阅读长文并执行自我体检提示词的模型之一。"
+      },
+      {
+        "name": "Claude",
+        "type": "model",
+        "why": "作者建议用来阅读长文并执行自我体检提示词的模型之一。"
+      }
+    ],
+    "meta": {
+      "likes": 590,
+      "retweets": 66,
+      "views": 274164
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:02"
+  },
+  {
+    "id": "6b11e2654300",
+    "url": "https://www.douyin.com/video/7708140683911073059",
+    "source": "douyin",
+    "title": "保研上岸指南：争取面试资格与通过面试",
+    "author": "依问三不知",
+    "published": "2026-11-15 10:30",
+    "one_line": "保研分两步：先靠成绩、科研、英语拿到面试资格，再靠科研成果与规划通过面试。",
+    "summary": "该视频面向保研申请者，将保研成功拆解为“获取面试资格”和“通过面试”两个环节。获取资格方面，院校层次无法改变，应重点提升成绩排名、积累科研经历和英语能力：大一、大二专注课内学习，大三可投入科研；竞赛成果可转化为期刊论文，并选择与专业相关的比赛；英语关注六级成绩，12月考试需提前复习，也可转战托福、雅思。面试环节包括面试、笔试、机试和论文复现，其中约60%题目出自科研成果，20%为客观题，10%为英文考核，10%涉及个人规划与性格。准备时应梳理研究成果、准备面试题库、训练英语口语，并展现对目标院校的了解与忠诚。",
+    "key_points": [
+      "保研成功的关键是获取面试资格和通过面试两个环节",
+      "获取资格需提升成绩排名、积累科研经历、提高英语能力",
+      "竞赛成果可转化为期刊论文，应选择与专业相关的比赛",
+      "面试题目约60%出自科研成果，20%为客观题，10%为英文考核，10%涉及个人规划与性格",
+      "面试准备包括梳理科研成果、准备题库、训练英语口语、展现对目标院校的忠诚"
+    ],
+    "body": "## 视频简介\n\n保研上岸指南：争取面试资格+拿到铁offer #保研攻略 #保研申请 #保研面试 #科研竞赛 #抖音精选app征稿中\n\n## 作者简介\n\n浙大自动化(控制)机器人方向\n竺院创新与创业管理强化班\n🫵🏻依门主理人 | 非典型全栈工程师\n没有人天然愚蠢，我们都是能工智人\n\n## 章节要点\n\n保研成功需重点关注两个环节：获得面试资格和通过面试。在获取面试资格方面，要努力提高成绩排名、积累科研经历和提升英语能力。面试时，要充分准备科研成果、专业知识、英语表达和个人规划。同时，展现对目标院校的了解和忠诚，以提高竞争力。\n\n- 00:02 **引言**\n- 00:30 **获取面试资格**：院校层次无法改变，需关注成绩排名、科研经历和英语能力。大一、大二同学专注课内学习，大三同学分情况讨论，可投入科研。\n- 04:09 **科研与竞赛**：竞赛成果转化为期刊论文，选择与专业相关的比赛。\n- 05:14 **英语能力**：关注六级成绩，12月考试需提前复习，可转战托福、雅思。\n- 05:40 **小结**：提升排名，做科研，英语成绩过线。\n- 05:51 **面试考核**：包括面试、笔试、机试、论文复现等，60%题目出自科研成果，20%为客观题，10%为英文考核，10%与个人规划和性格有关。\n- 07:19 **面试准备**：准备研究成果介绍，审视科研经历，准备面试题库，训练英语口语，表现对学校的忠诚。",
+    "tags": [
+      "抖音",
+      "保研攻略",
+      "保研申请",
+      "保研面试",
+      "科研竞赛",
+      "抖音精选app征稿中",
+      "保研",
+      "面试准备",
+      "科研经历",
+      "英语能力",
+      "升学规划"
+    ],
+    "relevance": 1,
+    "is_valid": true,
+    "invalid_reason": "",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "description": "保研成功需重点关注两个环节：获得面试资格和通过面试。在获取面试资格方面，要努力提高成绩排名、积累科研经历和提升英语能力。面试时，要充分准备科研成果、专业知识、英语表达和个人规划。同时，展现对目标院校的了解和忠诚，以提高竞争力。",
+      "aweme_id": "7708140683911073059",
+      "duration_sec": 701,
+      "likes": 1739,
+      "comments": 78,
+      "shares": 296,
+      "collects": 1270,
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/894a518a4d5a4721e2b4709ed5d9335f~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113635600&x-signature=f%2BdVd4gmMeR%2FncDCt5se7qvgeNg%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261226175338D1E4A690DE0D043F70A5",
+      "signature": "浙大自动化(控制)机器人方向\n竺院创新与创业管理强化班\n🫵🏻依门主理人 | 非典型全栈工程师\n没有人天然愚蠢，我们都是能工智人"
+    },
+    "note": "依问三不知：保研上岸指南：争取面试资格+拿到铁offer",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:02"
+  },
+  {
+    "id": "ba59b981e64a",
+    "url": "https://www.youtube.com/watch?v=Lf8JmkrGwo4",
+    "source": "youtube",
+    "title": "【二周年问答】出国篇：该不该出国、怎么出国、怎么留下来",
+    "author": "马司库",
+    "published": "2026-08-12",
+    "one_line": "视频问答聚焦移民出国与求职经验，与AI技术主题无关。",
+    "summary": "该视频为作者“马司库”的两周年观众问答特别节目，主题为出国与移民。作者称收到七百多个问题，其中近300条与出国相关，因涉及私人信息，故将问题合并同类项后集中回答。视频章节涵盖是否该移民、在澳求职经历（白领如何找工作）、适合移民的四类人群及去向、西方各国移民政策变化、为何不建议找中介（揭秘移民/留学中介商业模式），以及15个具体问题的回答。内容为个人经验分享，未涉及大模型、AI Agent或开源工具。",
+    "key_points": [
+      "视频主题为出国与移民问答，非技术内容",
+      "作者称收到七百多个问题，近300条与出国相关",
+      "章节包括移民决策、澳洲求职、四类人群去向与政策变化",
+      "作者建议不要找中介，并分析移民/留学中介商业模式"
+    ],
+    "body": "## 视频简介\n\n我低估了之前這波出入境新規的影响力，兩週年觀眾問答特别节目大家提交了七百多个问题，其中近300条都是关于怎么出国的，而且还提供了很多私人信息，但我认为不能在节目里展示，所以只能把大家的问题合并同类项，这期专门回答出国的问题，下两期再专门回答政治相关的问题，视频制作方面因为都是干货，就比较简陋了，敬请见谅。\n\n0:00 intro\n1:01 该不该移民\n3:58 我在澳的求职经历：白领怎么找工作？\n6:27 【最适合】移民4档人：分别该去哪儿？\n12:14 西方各国移民政策会怎么变？\n15:01 为何别找中介？揭秘移民/留学中介商业模式\n17:17 回答15个问题",
+    "tags": [
+      "YouTube",
+      "移民",
+      "出国",
+      "求职",
+      "个人经验",
+      "非技术内容"
+    ],
+    "relevance": 1,
+    "is_valid": false,
+    "invalid_reason": "正文仅为视频简介与章节时间戳，内容主题是移民、出国与求职经验，未涉及大模型、AI Agent 或开源工具等读者关注主题，且无实质可提取的技术信息。",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "video_id": "Lf8JmkrGwo4"
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:02"
+  },
+  {
+    "id": "6090e667d9a0",
+    "url": "https://www.douyin.com/video/7705828862982147382",
+    "source": "douyin",
+    "title": "保研绩点与加分规则讲解（抖音视频）",
+    "author": "依问三不知",
+    "published": "2026-11-09 10:30",
+    "one_line": "该视频讲解保研绩点与加分规则，但正文没有实质内容。",
+    "summary": "该页面是抖音视频的简介页，正文只有标题、话题标签和作者简介，没有视频讲解的文字内容。主题是保研绩点、保研名额与科研竞赛加分规则，属于升学经验分享，与读者关注的大模型、AI Agent、开源工具主题无关。",
+    "key_points": [
+      "正文只有视频简介和作者简介，没有可提取的实质信息",
+      "主题为保研绩点与加分规则，属于升学经验分享",
+      "内容与读者关注的大模型、AI Agent、开源工具主题无关"
+    ],
+    "body": "## 视频简介\n\n保研绩点&加分的那些弯弯绕绕，我来讲明白 #保研名额 #保研绩点 #保研加分 #科研竞赛 #抖音精选app征稿中\n\n## 作者简介\n\n浙大自动化(控制)机器人方向\n竺院创新与创业管理强化班\n🫵🏻依门主理人 | 非典型全栈工程师\n没有人天然愚蠢，我们都是能工智人",
+    "tags": [
+      "抖音",
+      "保研名额",
+      "保研绩点",
+      "保研加分",
+      "科研竞赛",
+      "抖音精选app征稿中",
+      "保研",
+      "升学经验",
+      "抖音视频",
+      "无关内容"
+    ],
+    "relevance": 1,
+    "is_valid": false,
+    "invalid_reason": "正文只有视频简介和作者简介，没有实际内容；视频内容无法从文本中获取，且与读者关注的大模型、AI Agent、开源工具主题无关。",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "aweme_id": "7705828862982147382",
+      "duration_sec": 329,
+      "likes": 6668,
+      "comments": 107,
+      "shares": 2050,
+      "collects": 5891,
+      "cover": "https://p9-pc-sign.douyinpic.com/image-cut-tos-priv/ff928c0d5ba3bae4f5db992d68566240~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113635600&x-signature=FRcGnyyGby9jFxrzBOboJ0W8EPw%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122617534974ABD057DF5490B4EA4D",
+      "signature": "浙大自动化(控制)机器人方向\n竺院创新与创业管理强化班\n🫵🏻依门主理人 | 非典型全栈工程师\n没有人天然愚蠢，我们都是能工智人"
+    },
+    "note": "依问三不知：保研绩点&加分的那些弯弯绕绕，我来讲明白 #保研",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:02"
+  },
+  {
+    "id": "3215639d7f23",
+    "url": "https://weixin.qq.com/sph/AwEZsQU8t8",
+    "source": "sph",
+    "title": "公司电脑出现该图标即被监控（视频简介）",
+    "author": "宇浩玩数码",
+    "published": "2026-12-17 10:02",
+    "one_line": "内容仅为视频简介与标签，无有效信息。",
+    "summary": "",
+    "key_points": [],
+    "body": "## 视频简介\n\n公司电脑一旦出现这个图标，就说明被监控了！\n#电脑知识#WINDIWS#电脑小知识#监控",
+    "tags": [
+      "微信视频号",
+      "电脑知识",
+      "WINDIWS",
+      "电脑小知识",
+      "监控",
+      "电脑安全",
+      "监控识别",
+      "Windows"
+    ],
+    "relevance": 1,
+    "is_valid": false,
+    "invalid_reason": "正文仅为视频简介与话题标签，无实质内容，且主题为电脑监控图标识别，与大模型/LLM、AI Agent、开源工具无关。",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "likes": "3770",
+      "collects": "1.8万",
+      "shares": "5.3万",
+      "comments": "788",
+      "cover": "https://finder.video.qq.com/251/20304/stodownload?encfilekey=KGDRibp2wkicLicVMn06rM85dsSibUJE9VFb8MY3zMZhic10bQ5n6urXt4OS3S68M61OLPPULKQv7hTicYic59KwUTJYA&token=Cvvj5Ix3eezy5qZNI6uMRNsiamAVQuPNs92fumbqBfjQvBmWxEDLVdEwZvgKkiajJYzayTWP6UtUOw1Qv87yHXdPX2C9mp5sGiaF7Yfxn75nIcEZEL6nPf4icmo688tK09445EUpvJk8Xhov8Izib8sOpDR4ZbbGxBzqMEKuWs7TjWoplxDrngiaRw4GJJwjJh7eXeQws9LPPFHdXv3zqj0VLhfRRwPGtn0BV47eicPh2vc9Ok&hy=SH&idx=1&m=&scene=2&uzid=1&wxampicformat=503&picformat=200"
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:02"
+  },
+  {
+    "id": "d40474f438e6",
+    "url": "https://weixin.qq.com/sph/AoSPQE3YAj",
+    "source": "sph",
+    "title": "真正的神探夏洛克非常强大，但谨慎使用！",
+    "author": "小恺越来越好",
+    "published": "2026-11-25 17:51",
+    "one_line": "仅有视频标题与标签，无实质内容。",
+    "summary": "",
+    "key_points": [],
+    "body": "## 视频简介\n\n真正的神探夏洛克非常强大，但谨慎使用！#AI #宝藏工具 #效率神器",
+    "tags": [
+      "微信视频号",
+      "AI",
+      "宝藏工具",
+      "效率神器",
+      "AI工具",
+      "效率工具"
+    ],
+    "relevance": 1,
+    "is_valid": false,
+    "invalid_reason": "正文仅为视频标题与话题标签，无任何实质内容，无法提取有效信息。",
+    "resources": [],
+    "mentioned": [],
+    "meta": {
+      "likes": "246",
+      "collects": "1367",
+      "shares": "4872",
+      "comments": "76",
+      "cover": "https://finder.video.qq.com/251/20304/stodownload?encfilekey=2fG3V4WwQPnzU7hguf4Oznq67Eq7HxEPOAaaWZn1ap0sH0Rt5rnhz6A7pEL8ycMmkib0oIJ162U8lyTAYDLic8HLzzyPibCSwKc4NAfk8ibUaCE&token=Cvvj5Ix3eezy5qZNI6uMRJDAPJQ7wH9gh7S1O0dJo6E3SQlZFZXNZubmkqwhwibxG7fINQppsia3ibK1dCsicfeDpOsOicfsXJgNp0kfjmVRsm8Upvzb6oicrHVPUhJWloicY902nUvibdRicdiaqlleGbZTOj3BB7PbHpQ2D97Hj0uAafqK8TarF5aVHn5KjPLoiafHRmp2ia3ibTRgFfVxSCictRy1bQzwCDXyibHUGOa82UUAyl2ibpw&hy=SH&idx=1&m=0a54d6eb1868b970e60c15bdcee89608&uzid=1&wxampicformat=503&picformat=200"
+    },
+    "note": "",
+    "status": "ok",
+    "error": "",
+    "analyzer": "llm",
+    "processed_at": "2026-12-26T17:54:02"
+  }
+]
